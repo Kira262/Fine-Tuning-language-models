@@ -1,0 +1,800 @@
+{"language": "gujarati", "english": "Can you help me find this product?", "romanised": "Tame mane aa product find karva help kari sako?"}
+{"language": "hindi", "english": "Can you help me find this product?", "romanised": "Kya aap mujhe yeh product dhoondhne me help kar sakte ho?"}
+{"language": "gujarati", "english": "Do you want to add this to your cart?", "romanised": "Tame aa ne tamara cart ma add karva chaho chho?"}
+{"language": "hindi", "english": "Do you want to add this to your cart?", "romanised": "Kya aap ise apne cart me add karna chahte ho?"}
+{"language": "gujarati", "english": "I am going home", "romanised": "Hu ghar jaau chhu"}
+{"language": "hindi", "english": "I am going home", "romanised": "Main ghar ja raha hoon"}
+{"language": "gujarati", "english": "I don't want chairs", "romanised": "Mane chairs nathi joiye"}
+{"language": "hindi", "english": "I don't want chairs", "romanised": "Mujhe chairs nahi chahiye"}
+{"language": "gujarati", "english": "I don't want jeans", "romanised": "Mane jeans nathi joiye"}
+{"language": "hindi", "english": "I don't want jeans", "romanised": "Mujhe jeans nahi chahiye"}
+{"language": "gujarati", "english": "I don't want oils", "romanised": "Mane oils nathi joiye"}
+{"language": "hindi", "english": "I don't want oils", "romanised": "Mujhe oils nahi chahiye"}
+{"language": "gujarati", "english": "I don't want orders", "romanised": "Mane orders nathi joiye"}
+{"language": "hindi", "english": "I don't want orders", "romanised": "Mujhe orders nahi chahiye"}
+{"language": "gujarati", "english": "I like this best jacket", "romanised": "Mane aa best jacket game che"}
+{"language": "hindi", "english": "I like this best jacket", "romanised": "Mujhe yeh best jacket pasand hai"}
+{"language": "gujarati", "english": "I like this best phone", "romanised": "Mane aa best phone game che"}
+{"language": "hindi", "english": "I like this best phone", "romanised": "Mujhe yeh best phone pasand hai"}
+{"language": "gujarati", "english": "I like this best product", "romanised": "Mane aa best product game che"}
+{"language": "hindi", "english": "I like this best product", "romanised": "Mujhe yeh best product pasand hai"}
+{"language": "gujarati", "english": "I like this black camera", "romanised": "Mane aa black camera game che"}
+{"language": "hindi", "english": "I like this black camera", "romanised": "Mujhe yeh black camera pasand hai"}
+{"language": "gujarati", "english": "I like this blue order", "romanised": "Mane aa blue order game che"}
+{"language": "hindi", "english": "I like this blue order", "romanised": "Mujhe yeh blue order pasand hai"}
+{"language": "gujarati", "english": "I like this cheap bag", "romanised": "Mane aa cheap bag game che"}
+{"language": "hindi", "english": "I like this cheap bag", "romanised": "Mujhe yeh cheap bag pasand hai"}
+{"language": "gujarati", "english": "I like this cheap bottle", "romanised": "Mane aa cheap bottle game che"}
+{"language": "hindi", "english": "I like this cheap bottle", "romanised": "Mujhe yeh cheap bottle pasand hai"}
+{"language": "gujarati", "english": "I like this cheap gift", "romanised": "Mane aa cheap gift game che"}
+{"language": "hindi", "english": "I like this cheap gift", "romanised": "Mujhe yeh cheap gift pasand hai"}
+{"language": "gujarati", "english": "I like this cheap hat", "romanised": "Mane aa cheap hat game che"}
+{"language": "hindi", "english": "I like this cheap hat", "romanised": "Mujhe yeh cheap hat pasand hai"}
+{"language": "gujarati", "english": "I like this cheap speaker", "romanised": "Mane aa cheap speaker game che"}
+{"language": "hindi", "english": "I like this cheap speaker", "romanised": "Mujhe yeh cheap speaker pasand hai"}
+{"language": "gujarati", "english": "I like this good camera", "romanised": "Mane aa good camera game che"}
+{"language": "hindi", "english": "I like this good camera", "romanised": "Mujhe yeh good camera pasand hai"}
+{"language": "gujarati", "english": "I like this good charger", "romanised": "Mane aa good charger game che"}
+{"language": "hindi", "english": "I like this good charger", "romanised": "Mujhe yeh good charger pasand hai"}
+{"language": "gujarati", "english": "I like this good order", "romanised": "Mane aa good order game che"}
+{"language": "hindi", "english": "I like this good order", "romanised": "Mujhe yeh good order pasand hai"}
+{"language": "gujarati", "english": "I like this heavy item", "romanised": "Mane aa heavy item game che"}
+{"language": "hindi", "english": "I like this heavy item", "romanised": "Mujhe yeh heavy item pasand hai"}
+{"language": "gujarati", "english": "I like this heavy shirt", "romanised": "Mane aa heavy shirt game che"}
+{"language": "hindi", "english": "I like this heavy shirt", "romanised": "Mujhe yeh heavy shirt pasand hai"}
+{"language": "gujarati", "english": "I like this large table", "romanised": "Mane aa large table game che"}
+{"language": "hindi", "english": "I like this large table", "romanised": "Mujhe yeh large table pasand hai"}
+{"language": "gujarati", "english": "I like this new bag", "romanised": "Mane aa new bag game che"}
+{"language": "hindi", "english": "I like this new bag", "romanised": "Mujhe yeh new bag pasand hai"}
+{"language": "gujarati", "english": "I like this new dress", "romanised": "Mane aa new dress game che"}
+{"language": "hindi", "english": "I like this new dress", "romanised": "Mujhe yeh new dress pasand hai"}
+{"language": "gujarati", "english": "I like this new shirt", "romanised": "Mane aa new shirt game che"}
+{"language": "hindi", "english": "I like this new shirt", "romanised": "Mujhe yeh new shirt pasand hai"}
+{"language": "gujarati", "english": "I like this old book", "romanised": "Mane aa old book game che"}
+{"language": "hindi", "english": "I like this old book", "romanised": "Mujhe yeh old book pasand hai"}
+{"language": "gujarati", "english": "I like this old box", "romanised": "Mane aa old box game che"}
+{"language": "hindi", "english": "I like this old box", "romanised": "Mujhe yeh old box pasand hai"}
+{"language": "gujarati", "english": "I like this old cable", "romanised": "Mane aa old cable game che"}
+{"language": "hindi", "english": "I like this old cable", "romanised": "Mujhe yeh old cable pasand hai"}
+{"language": "gujarati", "english": "I like this old hat", "romanised": "Mane aa old hat game che"}
+{"language": "hindi", "english": "I like this old hat", "romanised": "Mujhe yeh old hat pasand hai"}
+{"language": "gujarati", "english": "I like this red bag", "romanised": "Mane aa red bag game che"}
+{"language": "hindi", "english": "I like this red bag", "romanised": "Mujhe yeh red bag pasand hai"}
+{"language": "gujarati", "english": "I like this red book", "romanised": "Mane aa red book game che"}
+{"language": "hindi", "english": "I like this red book", "romanised": "Mujhe yeh red book pasand hai"}
+{"language": "gujarati", "english": "I like this red box", "romanised": "Mane aa red box game che"}
+{"language": "hindi", "english": "I like this red box", "romanised": "Mujhe yeh red box pasand hai"}
+{"language": "gujarati", "english": "I like this red toy", "romanised": "Mane aa red toy game che"}
+{"language": "hindi", "english": "I like this red toy", "romanised": "Mujhe yeh red toy pasand hai"}
+{"language": "gujarati", "english": "I like this small keyboard", "romanised": "Mane aa small keyboard game che"}
+{"language": "hindi", "english": "I like this small keyboard", "romanised": "Mujhe yeh small keyboard pasand hai"}
+{"language": "gujarati", "english": "I like this small speaker", "romanised": "Mane aa small speaker game che"}
+{"language": "hindi", "english": "I like this small speaker", "romanised": "Mujhe yeh small speaker pasand hai"}
+{"language": "gujarati", "english": "I like this white item", "romanised": "Mane aa white item game che"}
+{"language": "hindi", "english": "I like this white item", "romanised": "Mujhe yeh white item pasand hai"}
+{"language": "gujarati", "english": "I need a mixer", "romanised": "Mane mixer joiye"}
+{"language": "hindi", "english": "I need a mixer", "romanised": "Mujhe mixer chahiye"}
+{"language": "gujarati", "english": "I need five cameras", "romanised": "Mane paanch cameras joiye"}
+{"language": "hindi", "english": "I need five cameras", "romanised": "Mujhe paanch cameras chahiye"}
+{"language": "gujarati", "english": "I need five speakers", "romanised": "Mane paanch speakers joiye"}
+{"language": "hindi", "english": "I need five speakers", "romanised": "Mujhe paanch speakers chahiye"}
+{"language": "gujarati", "english": "I need four books", "romanised": "Mane char books joiye"}
+{"language": "hindi", "english": "I need four books", "romanised": "Mujhe char books chahiye"}
+{"language": "gujarati", "english": "I need four socks", "romanised": "Mane char socks joiye"}
+{"language": "hindi", "english": "I need four socks", "romanised": "Mujhe char socks chahiye"}
+{"language": "gujarati", "english": "I need four tables", "romanised": "Mane char tables joiye"}
+{"language": "hindi", "english": "I need four tables", "romanised": "Mujhe char tables chahiye"}
+{"language": "gujarati", "english": "I need gifts", "romanised": "Mane gifts joiye"}
+{"language": "hindi", "english": "I need gifts", "romanised": "Mujhe gifts chahiye"}
+{"language": "gujarati", "english": "I need hats", "romanised": "Mane hats joiye"}
+{"language": "hindi", "english": "I need hats", "romanised": "Mujhe hats chahiye"}
+{"language": "gujarati", "english": "I need ten jackets", "romanised": "Mane das jackets joiye"}
+{"language": "hindi", "english": "I need ten jackets", "romanised": "Mujhe das jackets chahiye"}
+{"language": "gujarati", "english": "I need ten laptops", "romanised": "Mane das laptops joiye"}
+{"language": "hindi", "english": "I need ten laptops", "romanised": "Mujhe das laptops chahiye"}
+{"language": "gujarati", "english": "I need three jackets", "romanised": "Mane tran jackets joiye"}
+{"language": "hindi", "english": "I need three jackets", "romanised": "Mujhe teen jackets chahiye"}
+{"language": "gujarati", "english": "I need three tables", "romanised": "Mane tran tables joiye"}
+{"language": "hindi", "english": "I need three tables", "romanised": "Mujhe teen tables chahiye"}
+{"language": "gujarati", "english": "I need two headphones", "romanised": "Mane be headphones joiye"}
+{"language": "hindi", "english": "I need two headphones", "romanised": "Mujhe do headphones chahiye"}
+{"language": "gujarati", "english": "I need two watches", "romanised": "Mane be watches joiye"}
+{"language": "hindi", "english": "I need two watches", "romanised": "Mujhe do watches chahiye"}
+{"language": "gujarati", "english": "I need wallets", "romanised": "Mane wallets joiye"}
+{"language": "hindi", "english": "I need wallets", "romanised": "Mujhe wallets chahiye"}
+{"language": "gujarati", "english": "I want a best item", "romanised": "Mane best item joiye"}
+{"language": "hindi", "english": "I want a best item", "romanised": "Mujhe best item chahiye"}
+{"language": "gujarati", "english": "I want a best laptop", "romanised": "Mane best laptop joiye"}
+{"language": "hindi", "english": "I want a best laptop", "romanised": "Mujhe best laptop chahiye"}
+{"language": "gujarati", "english": "I want a best speaker", "romanised": "Mane best speaker joiye"}
+{"language": "hindi", "english": "I want a best speaker", "romanised": "Mujhe best speaker chahiye"}
+{"language": "gujarati", "english": "I want a black book", "romanised": "Mane black book joiye"}
+{"language": "hindi", "english": "I want a black book", "romanised": "Mujhe black book chahiye"}
+{"language": "gujarati", "english": "I want a black camera", "romanised": "Mane black camera joiye"}
+{"language": "hindi", "english": "I want a black camera", "romanised": "Mujhe black camera chahiye"}
+{"language": "gujarati", "english": "I want a cheap gift", "romanised": "Mane cheap gift joiye"}
+{"language": "hindi", "english": "I want a cheap gift", "romanised": "Mujhe cheap gift chahiye"}
+{"language": "gujarati", "english": "I want a cheap item", "romanised": "Mane cheap item joiye"}
+{"language": "hindi", "english": "I want a cheap item", "romanised": "Mujhe cheap item chahiye"}
+{"language": "gujarati", "english": "I want a cheap keyboard", "romanised": "Mane cheap keyboard joiye"}
+{"language": "hindi", "english": "I want a cheap keyboard", "romanised": "Mujhe cheap keyboard chahiye"}
+{"language": "gujarati", "english": "I want a cheap phone", "romanised": "Mane cheap phone joiye"}
+{"language": "hindi", "english": "I want a cheap phone", "romanised": "Mujhe cheap phone chahiye"}
+{"language": "gujarati", "english": "I want a good hat", "romanised": "Mane good hat joiye"}
+{"language": "hindi", "english": "I want a good hat", "romanised": "Mujhe good hat chahiye"}
+{"language": "gujarati", "english": "I want a good jacket", "romanised": "Mane good jacket joiye"}
+{"language": "hindi", "english": "I want a good jacket", "romanised": "Mujhe good jacket chahiye"}
+{"language": "gujarati", "english": "I want a good toy", "romanised": "Mane good toy joiye"}
+{"language": "hindi", "english": "I want a good toy", "romanised": "Mujhe good toy chahiye"}
+{"language": "gujarati", "english": "I want a hat", "romanised": "Mane hat joiye"}
+{"language": "hindi", "english": "I want a hat", "romanised": "Mujhe hat chahiye"}
+{"language": "gujarati", "english": "I want a heavy cable", "romanised": "Mane heavy cable joiye"}
+{"language": "hindi", "english": "I want a heavy cable", "romanised": "Mujhe heavy cable chahiye"}
+{"language": "gujarati", "english": "I want a heavy camera", "romanised": "Mane heavy camera joiye"}
+{"language": "hindi", "english": "I want a heavy camera", "romanised": "Mujhe heavy camera chahiye"}
+{"language": "gujarati", "english": "I want a jacket", "romanised": "Mane jacket joiye"}
+{"language": "hindi", "english": "I want a jacket", "romanised": "Mujhe jacket chahiye"}
+{"language": "gujarati", "english": "I want a new dress", "romanised": "Mane new dress joiye"}
+{"language": "hindi", "english": "I want a new dress", "romanised": "Mujhe new dress chahiye"}
+{"language": "gujarati", "english": "I want a nice bottle", "romanised": "Mane nice bottle joiye"}
+{"language": "hindi", "english": "I want a nice bottle", "romanised": "Mujhe nice bottle chahiye"}
+{"language": "gujarati", "english": "I want a nice laptop", "romanised": "Mane nice laptop joiye"}
+{"language": "hindi", "english": "I want a nice laptop", "romanised": "Mujhe nice laptop chahiye"}
+{"language": "gujarati", "english": "I want a nice shoe", "romanised": "Mane nice shoe joiye"}
+{"language": "hindi", "english": "I want a nice shoe", "romanised": "Mujhe nice shoe chahiye"}
+{"language": "gujarati", "english": "I want a old box", "romanised": "Mane old box joiye"}
+{"language": "hindi", "english": "I want a old box", "romanised": "Mujhe old box chahiye"}
+{"language": "gujarati", "english": "I want a red hat", "romanised": "Mane red hat joiye"}
+{"language": "hindi", "english": "I want a red hat", "romanised": "Mujhe red hat chahiye"}
+{"language": "gujarati", "english": "I want a small book", "romanised": "Mane small book joiye"}
+{"language": "hindi", "english": "I want a small book", "romanised": "Mujhe small book chahiye"}
+{"language": "gujarati", "english": "I want a small box", "romanised": "Mane small box joiye"}
+{"language": "hindi", "english": "I want a small box", "romanised": "Mujhe small box chahiye"}
+{"language": "gujarati", "english": "I want a small item", "romanised": "Mane small item joiye"}
+{"language": "hindi", "english": "I want a small item", "romanised": "Mujhe small item chahiye"}
+{"language": "gujarati", "english": "I want a small product", "romanised": "Mane small product joiye"}
+{"language": "hindi", "english": "I want a small product", "romanised": "Mujhe small product chahiye"}
+{"language": "gujarati", "english": "I want a snack", "romanised": "Mane snack joiye"}
+{"language": "hindi", "english": "I want a snack", "romanised": "Mujhe snack chahiye"}
+{"language": "gujarati", "english": "I want a white camera", "romanised": "Mane white camera joiye"}
+{"language": "hindi", "english": "I want a white camera", "romanised": "Mujhe white camera chahiye"}
+{"language": "gujarati", "english": "I want a white keyboard", "romanised": "Mane white keyboard joiye"}
+{"language": "hindi", "english": "I want a white keyboard", "romanised": "Mujhe white keyboard chahiye"}
+{"language": "gujarati", "english": "I want a white offer", "romanised": "Mane white offer joiye"}
+{"language": "hindi", "english": "I want a white offer", "romanised": "Mujhe white offer chahiye"}
+{"language": "gujarati", "english": "I want chairs", "romanised": "Mane chairs joiye"}
+{"language": "hindi", "english": "I want chairs", "romanised": "Mujhe chairs chahiye"}
+{"language": "gujarati", "english": "I want fans", "romanised": "Mane fans joiye"}
+{"language": "hindi", "english": "I want fans", "romanised": "Mujhe fans chahiye"}
+{"language": "gujarati", "english": "I want four cameras", "romanised": "Mane char cameras joiye"}
+{"language": "hindi", "english": "I want four cameras", "romanised": "Mujhe char cameras chahiye"}
+{"language": "gujarati", "english": "I want four dresses", "romanised": "Mane char dresses joiye"}
+{"language": "hindi", "english": "I want four dresses", "romanised": "Mujhe char dresses chahiye"}
+{"language": "gujarati", "english": "I want four toys", "romanised": "Mane char toys joiye"}
+{"language": "hindi", "english": "I want four toys", "romanised": "Mujhe char toys chahiye"}
+{"language": "gujarati", "english": "I want socks", "romanised": "Mane socks joiye"}
+{"language": "hindi", "english": "I want socks", "romanised": "Mujhe socks chahiye"}
+{"language": "gujarati", "english": "I want ten boxes", "romanised": "Mane das boxes joiye"}
+{"language": "hindi", "english": "I want ten boxes", "romanised": "Mujhe das boxes chahiye"}
+{"language": "gujarati", "english": "I want ten socks", "romanised": "Mane das socks joiye"}
+{"language": "hindi", "english": "I want ten socks", "romanised": "Mujhe das socks chahiye"}
+{"language": "gujarati", "english": "I want ten tables", "romanised": "Mane das tables joiye"}
+{"language": "hindi", "english": "I want ten tables", "romanised": "Mujhe das tables chahiye"}
+{"language": "gujarati", "english": "I want three socks", "romanised": "Mane tran socks joiye"}
+{"language": "hindi", "english": "I want three socks", "romanised": "Mujhe teen socks chahiye"}
+{"language": "gujarati", "english": "I want two watches", "romanised": "Mane be watches joiye"}
+{"language": "hindi", "english": "I want two watches", "romanised": "Mujhe do watches chahiye"}
+{"language": "gujarati", "english": "I want watches", "romanised": "Mane watches joiye"}
+{"language": "hindi", "english": "I want watches", "romanised": "Mujhe watches chahiye"}
+{"language": "gujarati", "english": "I will come tomorrow", "romanised": "Hu kaal aavis"}
+{"language": "hindi", "english": "I will come tomorrow", "romanised": "Main kal aaunga"}
+{"language": "gujarati", "english": "Please confirm how many items you want to buy", "romanised": "Please confirm karo tame ketla items kharidva chaho chho"}
+{"language": "hindi", "english": "Please confirm how many items you want to buy", "romanised": "Please confirm karo aap kitne items kharidna chahte ho"}
+{"language": "gujarati", "english": "We have these products available in your size", "romanised": "Amare tamari size ma aa products available che"}
+{"language": "hindi", "english": "We have these products available in your size", "romanised": "Hamare paas aapki size me yeh products available hain"}
+{"language": "gujarati", "english": "Would you like to continue shopping?", "romanised": "Tame shopping continue karva chaho chho?"}
+{"language": "hindi", "english": "Would you like to continue shopping?", "romanised": "Aap shopping continue karna chahte ho?"}
+{"language": "gujarati", "english": "add fans to cart", "romanised": "Fans ne cart ma add karo"}
+{"language": "hindi", "english": "add fans to cart", "romanised": "Fans ko cart me add karo"}
+{"language": "gujarati", "english": "add gifts to cart", "romanised": "Gifts ne cart ma add karo"}
+{"language": "hindi", "english": "add gifts to cart", "romanised": "Gifts ko cart me add karo"}
+{"language": "gujarati", "english": "add lamps to cart", "romanised": "Lamps ne cart ma add karo"}
+{"language": "hindi", "english": "add lamps to cart", "romanised": "Lamps ko cart me add karo"}
+{"language": "gujarati", "english": "add orders to cart", "romanised": "Orders ne cart ma add karo"}
+{"language": "hindi", "english": "add orders to cart", "romanised": "Orders ko cart me add karo"}
+{"language": "gujarati", "english": "add snacks to cart", "romanised": "Snacks ne cart ma add karo"}
+{"language": "hindi", "english": "add snacks to cart", "romanised": "Snacks ko cart me add karo"}
+{"language": "gujarati", "english": "add this bag to cart", "romanised": "Aa bag ne cart ma add karo"}
+{"language": "hindi", "english": "add this bag to cart", "romanised": "Is bag ko cart me add karo"}
+{"language": "gujarati", "english": "add this bottle to cart", "romanised": "Aa bottle ne cart ma add karo"}
+{"language": "hindi", "english": "add this bottle to cart", "romanised": "Is bottle ko cart me add karo"}
+{"language": "gujarati", "english": "add this color to cart", "romanised": "Aa color ne cart ma add karo"}
+{"language": "hindi", "english": "add this color to cart", "romanised": "Is color ko cart me add karo"}
+{"language": "gujarati", "english": "add this oil to cart", "romanised": "Aa oil ne cart ma add karo"}
+{"language": "hindi", "english": "add this oil to cart", "romanised": "Is oil ko cart me add karo"}
+{"language": "gujarati", "english": "apply the coupon", "romanised": "Coupon apply karo"}
+{"language": "hindi", "english": "apply the coupon", "romanised": "Coupon apply karo"}
+{"language": "gujarati", "english": "are the creams cheap", "romanised": "Creams cheap che?"}
+{"language": "hindi", "english": "are the creams cheap", "romanised": "Kya creams cheap hain?"}
+{"language": "gujarati", "english": "are the dresses cheap", "romanised": "Dresses cheap che?"}
+{"language": "hindi", "english": "are the dresses cheap", "romanised": "Kya dresses cheap hain?"}
+{"language": "gujarati", "english": "are the gifts cheap", "romanised": "Gifts cheap che?"}
+{"language": "hindi", "english": "are the gifts cheap", "romanised": "Kya gifts cheap hain?"}
+{"language": "gujarati", "english": "are the offers cheap", "romanised": "Offers cheap che?"}
+{"language": "hindi", "english": "are the offers cheap", "romanised": "Kya offers cheap hain?"}
+{"language": "gujarati", "english": "are the snacks cheap", "romanised": "Snacks cheap che?"}
+{"language": "hindi", "english": "are the snacks cheap", "romanised": "Kya snacks cheap hain?"}
+{"language": "gujarati", "english": "buy headphones", "romanised": "Headphones kharido"}
+{"language": "hindi", "english": "buy headphones", "romanised": "Headphones kharido"}
+{"language": "gujarati", "english": "buy jeans", "romanised": "Jeans kharido"}
+{"language": "hindi", "english": "buy jeans", "romanised": "Jeans kharido"}
+{"language": "gujarati", "english": "buy shoes", "romanised": "Shoes kharido"}
+{"language": "hindi", "english": "buy shoes", "romanised": "Shoes kharido"}
+{"language": "gujarati", "english": "buy the best chair", "romanised": "Best chair kharido"}
+{"language": "hindi", "english": "buy the best chair", "romanised": "Best chair kharido"}
+{"language": "gujarati", "english": "buy the best gift", "romanised": "Best gift kharido"}
+{"language": "hindi", "english": "buy the best gift", "romanised": "Best gift kharido"}
+{"language": "gujarati", "english": "buy the best order", "romanised": "Best order kharido"}
+{"language": "hindi", "english": "buy the best order", "romanised": "Best order kharido"}
+{"language": "gujarati", "english": "buy the best product", "romanised": "Best product kharido"}
+{"language": "hindi", "english": "buy the best product", "romanised": "Best product kharido"}
+{"language": "gujarati", "english": "buy the black dress", "romanised": "Black dress kharido"}
+{"language": "hindi", "english": "buy the black dress", "romanised": "Black dress kharido"}
+{"language": "gujarati", "english": "buy the black product", "romanised": "Black product kharido"}
+{"language": "hindi", "english": "buy the black product", "romanised": "Black product kharido"}
+{"language": "gujarati", "english": "buy the black watch", "romanised": "Black watch kharido"}
+{"language": "hindi", "english": "buy the black watch", "romanised": "Black watch kharido"}
+{"language": "gujarati", "english": "buy the blue box", "romanised": "Blue box kharido"}
+{"language": "hindi", "english": "buy the blue box", "romanised": "Blue box kharido"}
+{"language": "gujarati", "english": "buy the blue gift", "romanised": "Blue gift kharido"}
+{"language": "hindi", "english": "buy the blue gift", "romanised": "Blue gift kharido"}
+{"language": "gujarati", "english": "buy the good box", "romanised": "Good box kharido"}
+{"language": "hindi", "english": "buy the good box", "romanised": "Good box kharido"}
+{"language": "gujarati", "english": "buy the good charger", "romanised": "Good charger kharido"}
+{"language": "hindi", "english": "buy the good charger", "romanised": "Good charger kharido"}
+{"language": "gujarati", "english": "buy the good shirt", "romanised": "Good shirt kharido"}
+{"language": "hindi", "english": "buy the good shirt", "romanised": "Good shirt kharido"}
+{"language": "gujarati", "english": "buy the good speaker", "romanised": "Good speaker kharido"}
+{"language": "hindi", "english": "buy the good speaker", "romanised": "Good speaker kharido"}
+{"language": "gujarati", "english": "buy the good watch", "romanised": "Good watch kharido"}
+{"language": "hindi", "english": "buy the good watch", "romanised": "Good watch kharido"}
+{"language": "gujarati", "english": "buy the heavy bottle", "romanised": "Heavy bottle kharido"}
+{"language": "hindi", "english": "buy the heavy bottle", "romanised": "Heavy bottle kharido"}
+{"language": "gujarati", "english": "buy the heavy gift", "romanised": "Heavy gift kharido"}
+{"language": "hindi", "english": "buy the heavy gift", "romanised": "Heavy gift kharido"}
+{"language": "gujarati", "english": "buy the heavy laptop", "romanised": "Heavy laptop kharido"}
+{"language": "hindi", "english": "buy the heavy laptop", "romanised": "Heavy laptop kharido"}
+{"language": "gujarati", "english": "buy the heavy table", "romanised": "Heavy table kharido"}
+{"language": "hindi", "english": "buy the heavy table", "romanised": "Heavy table kharido"}
+{"language": "gujarati", "english": "buy the large item", "romanised": "Large item kharido"}
+{"language": "hindi", "english": "buy the large item", "romanised": "Large item kharido"}
+{"language": "gujarati", "english": "buy the large phone", "romanised": "Large phone kharido"}
+{"language": "hindi", "english": "buy the large phone", "romanised": "Large phone kharido"}
+{"language": "gujarati", "english": "buy the large toy", "romanised": "Large toy kharido"}
+{"language": "hindi", "english": "buy the large toy", "romanised": "Large toy kharido"}
+{"language": "gujarati", "english": "buy the new laptop", "romanised": "New laptop kharido"}
+{"language": "hindi", "english": "buy the new laptop", "romanised": "New laptop kharido"}
+{"language": "gujarati", "english": "buy the new offer", "romanised": "New offer kharido"}
+{"language": "hindi", "english": "buy the new offer", "romanised": "New offer kharido"}
+{"language": "gujarati", "english": "buy the new order", "romanised": "New order kharido"}
+{"language": "hindi", "english": "buy the new order", "romanised": "New order kharido"}
+{"language": "gujarati", "english": "buy the nice bag", "romanised": "Nice bag kharido"}
+{"language": "hindi", "english": "buy the nice bag", "romanised": "Nice bag kharido"}
+{"language": "gujarati", "english": "buy the nice camera", "romanised": "Nice camera kharido"}
+{"language": "hindi", "english": "buy the nice camera", "romanised": "Nice camera kharido"}
+{"language": "gujarati", "english": "buy the old box", "romanised": "Old box kharido"}
+{"language": "hindi", "english": "buy the old box", "romanised": "Old box kharido"}
+{"language": "gujarati", "english": "buy the old shoe", "romanised": "Old shoe kharido"}
+{"language": "hindi", "english": "buy the old shoe", "romanised": "Old shoe kharido"}
+{"language": "gujarati", "english": "buy the red cable", "romanised": "Red cable kharido"}
+{"language": "hindi", "english": "buy the red cable", "romanised": "Red cable kharido"}
+{"language": "gujarati", "english": "buy the red order", "romanised": "Red order kharido"}
+{"language": "hindi", "english": "buy the red order", "romanised": "Red order kharido"}
+{"language": "gujarati", "english": "buy the red table", "romanised": "Red table kharido"}
+{"language": "hindi", "english": "buy the red table", "romanised": "Red table kharido"}
+{"language": "gujarati", "english": "buy the small bottle", "romanised": "Small bottle kharido"}
+{"language": "hindi", "english": "buy the small bottle", "romanised": "Small bottle kharido"}
+{"language": "gujarati", "english": "buy the small gift", "romanised": "Small gift kharido"}
+{"language": "hindi", "english": "buy the small gift", "romanised": "Small gift kharido"}
+{"language": "gujarati", "english": "buy the small offer", "romanised": "Small offer kharido"}
+{"language": "hindi", "english": "buy the small offer", "romanised": "Small offer kharido"}
+{"language": "gujarati", "english": "buy this", "romanised": "Aa kharido"}
+{"language": "hindi", "english": "buy this", "romanised": "Yeh kharido"}
+{"language": "gujarati", "english": "buy this hat", "romanised": "Aa hat kharido"}
+{"language": "hindi", "english": "buy this hat", "romanised": "Yeh hat kharido"}
+{"language": "gujarati", "english": "buy this soap", "romanised": "Aa soap kharido"}
+{"language": "hindi", "english": "buy this soap", "romanised": "Yeh soap kharido"}
+{"language": "gujarati", "english": "buy this table", "romanised": "Aa table kharido"}
+{"language": "hindi", "english": "buy this table", "romanised": "Yeh table kharido"}
+{"language": "gujarati", "english": "buy wallets", "romanised": "Wallets kharido"}
+{"language": "hindi", "english": "buy wallets", "romanised": "Wallets kharido"}
+{"language": "gujarati", "english": "chairs are out of stock", "romanised": "Chairs stock ma nathi"}
+{"language": "hindi", "english": "chairs are out of stock", "romanised": "Chairs stock me nahi hain"}
+{"language": "gujarati", "english": "do you have a best chair", "romanised": "Tame best chair rakho chho?"}
+{"language": "hindi", "english": "do you have a best chair", "romanised": "Aapke paas best chair hai?"}
+{"language": "gujarati", "english": "do you have a black gift", "romanised": "Tame black gift rakho chho?"}
+{"language": "hindi", "english": "do you have a black gift", "romanised": "Aapke paas black gift hai?"}
+{"language": "gujarati", "english": "do you have a black jacket", "romanised": "Tame black jacket rakho chho?"}
+{"language": "hindi", "english": "do you have a black jacket", "romanised": "Aapke paas black jacket hai?"}
+{"language": "gujarati", "english": "do you have a blue laptop", "romanised": "Tame blue laptop rakho chho?"}
+{"language": "hindi", "english": "do you have a blue laptop", "romanised": "Aapke paas blue laptop hai?"}
+{"language": "gujarati", "english": "do you have a blue offer", "romanised": "Tame blue offer rakho chho?"}
+{"language": "hindi", "english": "do you have a blue offer", "romanised": "Aapke paas blue offer hai?"}
+{"language": "gujarati", "english": "do you have a heavy laptop", "romanised": "Tame heavy laptop rakho chho?"}
+{"language": "hindi", "english": "do you have a heavy laptop", "romanised": "Aapke paas heavy laptop hai?"}
+{"language": "gujarati", "english": "do you have a heavy table", "romanised": "Tame heavy table rakho chho?"}
+{"language": "hindi", "english": "do you have a heavy table", "romanised": "Aapke paas heavy table hai?"}
+{"language": "gujarati", "english": "do you have a large box", "romanised": "Tame large box rakho chho?"}
+{"language": "hindi", "english": "do you have a large box", "romanised": "Aapke paas large box hai?"}
+{"language": "gujarati", "english": "do you have a nice gift", "romanised": "Tame nice gift rakho chho?"}
+{"language": "hindi", "english": "do you have a nice gift", "romanised": "Aapke paas nice gift hai?"}
+{"language": "gujarati", "english": "do you have a nice speaker", "romanised": "Tame nice speaker rakho chho?"}
+{"language": "hindi", "english": "do you have a nice speaker", "romanised": "Aapke paas nice speaker hai?"}
+{"language": "gujarati", "english": "do you have a old cable", "romanised": "Tame old cable rakho chho?"}
+{"language": "hindi", "english": "do you have a old cable", "romanised": "Aapke paas old cable hai?"}
+{"language": "gujarati", "english": "do you have a old camera", "romanised": "Tame old camera rakho chho?"}
+{"language": "hindi", "english": "do you have a old camera", "romanised": "Aapke paas old camera hai?"}
+{"language": "gujarati", "english": "do you have a old product", "romanised": "Tame old product rakho chho?"}
+{"language": "hindi", "english": "do you have a old product", "romanised": "Aapke paas old product hai?"}
+{"language": "gujarati", "english": "do you have a red bag", "romanised": "Tame red bag rakho chho?"}
+{"language": "hindi", "english": "do you have a red bag", "romanised": "Aapke paas red bag hai?"}
+{"language": "gujarati", "english": "do you have a red keyboard", "romanised": "Tame red keyboard rakho chho?"}
+{"language": "hindi", "english": "do you have a red keyboard", "romanised": "Aapke paas red keyboard hai?"}
+{"language": "gujarati", "english": "do you have a small bottle", "romanised": "Tame small bottle rakho chho?"}
+{"language": "hindi", "english": "do you have a small bottle", "romanised": "Aapke paas small bottle hai?"}
+{"language": "gujarati", "english": "do you have a small shoe", "romanised": "Tame small shoe rakho chho?"}
+{"language": "hindi", "english": "do you have a small shoe", "romanised": "Aapke paas small shoe hai?"}
+{"language": "gujarati", "english": "do you have a small table", "romanised": "Tame small table rakho chho?"}
+{"language": "hindi", "english": "do you have a small table", "romanised": "Aapke paas small table hai?"}
+{"language": "gujarati", "english": "do you have a white dress", "romanised": "Tame white dress rakho chho?"}
+{"language": "hindi", "english": "do you have a white dress", "romanised": "Aapke paas white dress hai?"}
+{"language": "gujarati", "english": "do you have five boxes", "romanised": "Tame paanch boxes rakho chho?"}
+{"language": "hindi", "english": "do you have five boxes", "romanised": "Aapke paas paanch boxes hain?"}
+{"language": "gujarati", "english": "do you have five items", "romanised": "Tame paanch items rakho chho?"}
+{"language": "hindi", "english": "do you have five items", "romanised": "Aapke paas paanch items hain?"}
+{"language": "gujarati", "english": "do you have four items", "romanised": "Tame char items rakho chho?"}
+{"language": "hindi", "english": "do you have four items", "romanised": "Aapke paas char items hain?"}
+{"language": "gujarati", "english": "do you have four shoes", "romanised": "Tame char shoes rakho chho?"}
+{"language": "hindi", "english": "do you have four shoes", "romanised": "Aapke paas char shoes hain?"}
+{"language": "gujarati", "english": "do you have four toys", "romanised": "Tame char toys rakho chho?"}
+{"language": "hindi", "english": "do you have four toys", "romanised": "Aapke paas char toys hain?"}
+{"language": "gujarati", "english": "do you have lamps", "romanised": "Tame lamps rakho chho?"}
+{"language": "hindi", "english": "do you have lamps", "romanised": "Aapke paas lamps hain?"}
+{"language": "gujarati", "english": "do you have phones", "romanised": "Tame phones rakho chho?"}
+{"language": "hindi", "english": "do you have phones", "romanised": "Aapke paas phones hain?"}
+{"language": "gujarati", "english": "do you have ten cameras", "romanised": "Tame das cameras rakho chho?"}
+{"language": "hindi", "english": "do you have ten cameras", "romanised": "Aapke paas das cameras hain?"}
+{"language": "gujarati", "english": "do you have ten keyboards", "romanised": "Tame das keyboards rakho chho?"}
+{"language": "hindi", "english": "do you have ten keyboards", "romanised": "Aapke paas das keyboards hain?"}
+{"language": "gujarati", "english": "do you have ten laptops", "romanised": "Tame das laptops rakho chho?"}
+{"language": "hindi", "english": "do you have ten laptops", "romanised": "Aapke paas das laptops hain?"}
+{"language": "gujarati", "english": "do you have three cables", "romanised": "Tame tran cables rakho chho?"}
+{"language": "hindi", "english": "do you have three cables", "romanised": "Aapke paas teen cables hain?"}
+{"language": "gujarati", "english": "do you have three keyboards", "romanised": "Tame tran keyboards rakho chho?"}
+{"language": "hindi", "english": "do you have three keyboards", "romanised": "Aapke paas teen keyboards hain?"}
+{"language": "gujarati", "english": "do you have three orders", "romanised": "Tame tran orders rakho chho?"}
+{"language": "hindi", "english": "do you have three orders", "romanised": "Aapke paas teen orders hain?"}
+{"language": "gujarati", "english": "do you have three phones", "romanised": "Tame tran phones rakho chho?"}
+{"language": "hindi", "english": "do you have three phones", "romanised": "Aapke paas teen phones hain?"}
+{"language": "gujarati", "english": "do you have two hats", "romanised": "Tame be hats rakho chho?"}
+{"language": "hindi", "english": "do you have two hats", "romanised": "Aapke paas do hats hain?"}
+{"language": "gujarati", "english": "give me five bags", "romanised": "Mane paanch bags aapo"}
+{"language": "hindi", "english": "give me five bags", "romanised": "Mujhe paanch bags do"}
+{"language": "gujarati", "english": "give me four boxes", "romanised": "Mane char boxes aapo"}
+{"language": "hindi", "english": "give me four boxes", "romanised": "Mujhe char boxes do"}
+{"language": "gujarati", "english": "give me four chargers", "romanised": "Mane char chargers aapo"}
+{"language": "hindi", "english": "give me four chargers", "romanised": "Mujhe char chargers do"}
+{"language": "gujarati", "english": "give me four items", "romanised": "Mane char items aapo"}
+{"language": "hindi", "english": "give me four items", "romanised": "Mujhe char items do"}
+{"language": "gujarati", "english": "give me four phones", "romanised": "Mane char phones aapo"}
+{"language": "hindi", "english": "give me four phones", "romanised": "Mujhe char phones do"}
+{"language": "gujarati", "english": "give me ten bags", "romanised": "Mane das bags aapo"}
+{"language": "hindi", "english": "give me ten bags", "romanised": "Mujhe das bags do"}
+{"language": "gujarati", "english": "give me ten shoes", "romanised": "Mane das shoes aapo"}
+{"language": "hindi", "english": "give me ten shoes", "romanised": "Mujhe das shoes do"}
+{"language": "gujarati", "english": "give me ten socks", "romanised": "Mane das socks aapo"}
+{"language": "hindi", "english": "give me ten socks", "romanised": "Mujhe das socks do"}
+{"language": "gujarati", "english": "give me ten speakers", "romanised": "Mane das speakers aapo"}
+{"language": "hindi", "english": "give me ten speakers", "romanised": "Mujhe das speakers do"}
+{"language": "gujarati", "english": "give me two chargers", "romanised": "Mane be chargers aapo"}
+{"language": "hindi", "english": "give me two chargers", "romanised": "Mujhe do chargers do"}
+{"language": "gujarati", "english": "give me two socks", "romanised": "Mane be socks aapo"}
+{"language": "hindi", "english": "give me two socks", "romanised": "Mujhe do socks do"}
+{"language": "gujarati", "english": "glasses are out of stock", "romanised": "Glasses stock ma nathi"}
+{"language": "hindi", "english": "glasses are out of stock", "romanised": "Glasses stock me nahi hain"}
+{"language": "gujarati", "english": "how are you", "romanised": "Tame kem chho?"}
+{"language": "hindi", "english": "how are you", "romanised": "Aap kaise hain?"}
+{"language": "gujarati", "english": "is this item cheap", "romanised": "Aa item cheap che?"}
+{"language": "hindi", "english": "is this item cheap", "romanised": "Kya yeh item cheap hai?"}
+{"language": "gujarati", "english": "is this mixer cheap", "romanised": "Aa mixer cheap che?"}
+{"language": "hindi", "english": "is this mixer cheap", "romanised": "Kya yeh mixer cheap hai?"}
+{"language": "gujarati", "english": "is this watch cheap", "romanised": "Aa watch cheap che?"}
+{"language": "hindi", "english": "is this watch cheap", "romanised": "Kya yeh watch cheap hai?"}
+{"language": "gujarati", "english": "please give me a cooker", "romanised": "Please mane cooker aapo"}
+{"language": "hindi", "english": "please give me a cooker", "romanised": "Please mujhe cooker do"}
+{"language": "gujarati", "english": "please give me a keyboard", "romanised": "Please mane keyboard aapo"}
+{"language": "hindi", "english": "please give me a keyboard", "romanised": "Please mujhe keyboard do"}
+{"language": "gujarati", "english": "please give me a offer", "romanised": "Please mane offer aapo"}
+{"language": "hindi", "english": "please give me a offer", "romanised": "Please mujhe offer do"}
+{"language": "gujarati", "english": "please give me a oven", "romanised": "Please mane oven aapo"}
+{"language": "hindi", "english": "please give me a oven", "romanised": "Please mujhe oven do"}
+{"language": "gujarati", "english": "please give me a size", "romanised": "Please mane size aapo"}
+{"language": "hindi", "english": "please give me a size", "romanised": "Please mujhe size do"}
+{"language": "gujarati", "english": "please give me a sofa", "romanised": "Please mane sofa aapo"}
+{"language": "hindi", "english": "please give me a sofa", "romanised": "Please mujhe sofa do"}
+{"language": "gujarati", "english": "please pack the books", "romanised": "Please books pack karo"}
+{"language": "hindi", "english": "please pack the books", "romanised": "Please books pack karo"}
+{"language": "gujarati", "english": "please pack the dresses", "romanised": "Please dresses pack karo"}
+{"language": "hindi", "english": "please pack the dresses", "romanised": "Please dresses pack karo"}
+{"language": "gujarati", "english": "please pack the fruits", "romanised": "Please fruits pack karo"}
+{"language": "hindi", "english": "please pack the fruits", "romanised": "Please fruits pack karo"}
+{"language": "gujarati", "english": "please pack the speakers", "romanised": "Please speakers pack karo"}
+{"language": "hindi", "english": "please pack the speakers", "romanised": "Please speakers pack karo"}
+{"language": "gujarati", "english": "please send five cables", "romanised": "Please paanch cables moklo"}
+{"language": "hindi", "english": "please send five cables", "romanised": "Please paanch cables bhejo"}
+{"language": "gujarati", "english": "please send five orders", "romanised": "Please paanch orders moklo"}
+{"language": "hindi", "english": "please send five orders", "romanised": "Please paanch orders bhejo"}
+{"language": "gujarati", "english": "please send five speakers", "romanised": "Please paanch speakers moklo"}
+{"language": "hindi", "english": "please send five speakers", "romanised": "Please paanch speakers bhejo"}
+{"language": "gujarati", "english": "please send four bottles", "romanised": "Please char bottles moklo"}
+{"language": "hindi", "english": "please send four bottles", "romanised": "Please char bottles bhejo"}
+{"language": "gujarati", "english": "please send ten dresses", "romanised": "Please das dresses moklo"}
+{"language": "hindi", "english": "please send ten dresses", "romanised": "Please das dresses bhejo"}
+{"language": "gujarati", "english": "please send ten socks", "romanised": "Please das socks moklo"}
+{"language": "hindi", "english": "please send ten socks", "romanised": "Please das socks bhejo"}
+{"language": "gujarati", "english": "please send two cameras", "romanised": "Please be cameras moklo"}
+{"language": "hindi", "english": "please send two cameras", "romanised": "Please do cameras bhejo"}
+{"language": "gujarati", "english": "please send two dresses", "romanised": "Please be dresses moklo"}
+{"language": "hindi", "english": "please send two dresses", "romanised": "Please do dresses bhejo"}
+{"language": "gujarati", "english": "please show me a best book", "romanised": "Please mane best book batavo"}
+{"language": "hindi", "english": "please show me a best book", "romanised": "Please mujhe best book dikhao"}
+{"language": "gujarati", "english": "please show me a best chair", "romanised": "Please mane best chair batavo"}
+{"language": "hindi", "english": "please show me a best chair", "romanised": "Please mujhe best chair dikhao"}
+{"language": "gujarati", "english": "please show me a best order", "romanised": "Please mane best order batavo"}
+{"language": "hindi", "english": "please show me a best order", "romanised": "Please mujhe best order dikhao"}
+{"language": "gujarati", "english": "please show me a black book", "romanised": "Please mane black book batavo"}
+{"language": "hindi", "english": "please show me a black book", "romanised": "Please mujhe black book dikhao"}
+{"language": "gujarati", "english": "please show me a black speaker", "romanised": "Please mane black speaker batavo"}
+{"language": "hindi", "english": "please show me a black speaker", "romanised": "Please mujhe black speaker dikhao"}
+{"language": "gujarati", "english": "please show me a blue bag", "romanised": "Please mane blue bag batavo"}
+{"language": "hindi", "english": "please show me a blue bag", "romanised": "Please mujhe blue bag dikhao"}
+{"language": "gujarati", "english": "please show me a blue dress", "romanised": "Please mane blue dress batavo"}
+{"language": "hindi", "english": "please show me a blue dress", "romanised": "Please mujhe blue dress dikhao"}
+{"language": "gujarati", "english": "please show me a blue gift", "romanised": "Please mane blue gift batavo"}
+{"language": "hindi", "english": "please show me a blue gift", "romanised": "Please mujhe blue gift dikhao"}
+{"language": "gujarati", "english": "please show me a blue watch", "romanised": "Please mane blue watch batavo"}
+{"language": "hindi", "english": "please show me a blue watch", "romanised": "Please mujhe blue watch dikhao"}
+{"language": "gujarati", "english": "please show me a cheap chair", "romanised": "Please mane cheap chair batavo"}
+{"language": "hindi", "english": "please show me a cheap chair", "romanised": "Please mujhe cheap chair dikhao"}
+{"language": "gujarati", "english": "please show me a cheap hat", "romanised": "Please mane cheap hat batavo"}
+{"language": "hindi", "english": "please show me a cheap hat", "romanised": "Please mujhe cheap hat dikhao"}
+{"language": "gujarati", "english": "please show me a cheap laptop", "romanised": "Please mane cheap laptop batavo"}
+{"language": "hindi", "english": "please show me a cheap laptop", "romanised": "Please mujhe cheap laptop dikhao"}
+{"language": "gujarati", "english": "please show me a good cable", "romanised": "Please mane good cable batavo"}
+{"language": "hindi", "english": "please show me a good cable", "romanised": "Please mujhe good cable dikhao"}
+{"language": "gujarati", "english": "please show me a good offer", "romanised": "Please mane good offer batavo"}
+{"language": "hindi", "english": "please show me a good offer", "romanised": "Please mujhe good offer dikhao"}
+{"language": "gujarati", "english": "please show me a heavy gift", "romanised": "Please mane heavy gift batavo"}
+{"language": "hindi", "english": "please show me a heavy gift", "romanised": "Please mujhe heavy gift dikhao"}
+{"language": "gujarati", "english": "please show me a heavy item", "romanised": "Please mane heavy item batavo"}
+{"language": "hindi", "english": "please show me a heavy item", "romanised": "Please mujhe heavy item dikhao"}
+{"language": "gujarati", "english": "please show me a large offer", "romanised": "Please mane large offer batavo"}
+{"language": "hindi", "english": "please show me a large offer", "romanised": "Please mujhe large offer dikhao"}
+{"language": "gujarati", "english": "please show me a large shoe", "romanised": "Please mane large shoe batavo"}
+{"language": "hindi", "english": "please show me a large shoe", "romanised": "Please mujhe large shoe dikhao"}
+{"language": "gujarati", "english": "please show me a new charger", "romanised": "Please mane new charger batavo"}
+{"language": "hindi", "english": "please show me a new charger", "romanised": "Please mujhe new charger dikhao"}
+{"language": "gujarati", "english": "please show me a new dress", "romanised": "Please mane new dress batavo"}
+{"language": "hindi", "english": "please show me a new dress", "romanised": "Please mujhe new dress dikhao"}
+{"language": "gujarati", "english": "please show me a new item", "romanised": "Please mane new item batavo"}
+{"language": "hindi", "english": "please show me a new item", "romanised": "Please mujhe new item dikhao"}
+{"language": "gujarati", "english": "please show me a new laptop", "romanised": "Please mane new laptop batavo"}
+{"language": "hindi", "english": "please show me a new laptop", "romanised": "Please mujhe new laptop dikhao"}
+{"language": "gujarati", "english": "please show me a new toy", "romanised": "Please mane new toy batavo"}
+{"language": "hindi", "english": "please show me a new toy", "romanised": "Please mujhe new toy dikhao"}
+{"language": "gujarati", "english": "please show me a nice charger", "romanised": "Please mane nice charger batavo"}
+{"language": "hindi", "english": "please show me a nice charger", "romanised": "Please mujhe nice charger dikhao"}
+{"language": "gujarati", "english": "please show me a red dress", "romanised": "Please mane red dress batavo"}
+{"language": "hindi", "english": "please show me a red dress", "romanised": "Please mujhe red dress dikhao"}
+{"language": "gujarati", "english": "please show me a red item", "romanised": "Please mane red item batavo"}
+{"language": "hindi", "english": "please show me a red item", "romanised": "Please mujhe red item dikhao"}
+{"language": "gujarati", "english": "please show me a red jacket", "romanised": "Please mane red jacket batavo"}
+{"language": "hindi", "english": "please show me a red jacket", "romanised": "Please mujhe red jacket dikhao"}
+{"language": "gujarati", "english": "please show me a red shoe", "romanised": "Please mane red shoe batavo"}
+{"language": "hindi", "english": "please show me a red shoe", "romanised": "Please mujhe red shoe dikhao"}
+{"language": "gujarati", "english": "please show me a white gift", "romanised": "Please mane white gift batavo"}
+{"language": "hindi", "english": "please show me a white gift", "romanised": "Please mujhe white gift dikhao"}
+{"language": "gujarati", "english": "please show me a white offer", "romanised": "Please mane white offer batavo"}
+{"language": "hindi", "english": "please show me a white offer", "romanised": "Please mujhe white offer dikhao"}
+{"language": "gujarati", "english": "please show me the glasses", "romanised": "Please mane glasses batavo"}
+{"language": "hindi", "english": "please show me the glasses", "romanised": "Please mujhe glasses dikhao"}
+{"language": "gujarati", "english": "please show me the headphones", "romanised": "Please mane headphones batavo"}
+{"language": "hindi", "english": "please show me the headphones", "romanised": "Please mujhe headphones dikhao"}
+{"language": "gujarati", "english": "please show me the lamps", "romanised": "Please mane lamps batavo"}
+{"language": "hindi", "english": "please show me the lamps", "romanised": "Please mujhe lamps dikhao"}
+{"language": "gujarati", "english": "please show me the tickets", "romanised": "Please mane tickets batavo"}
+{"language": "hindi", "english": "please show me the tickets", "romanised": "Please mujhe tickets dikhao"}
+{"language": "gujarati", "english": "remove fruits from cart", "romanised": "Fruits ne cart mathi remove karo"}
+{"language": "hindi", "english": "remove fruits from cart", "romanised": "Fruits ko cart se remove karo"}
+{"language": "gujarati", "english": "remove jeans from cart", "romanised": "Jeans ne cart mathi remove karo"}
+{"language": "hindi", "english": "remove jeans from cart", "romanised": "Jeans ko cart se remove karo"}
+{"language": "gujarati", "english": "remove lamps from cart", "romanised": "Lamps ne cart mathi remove karo"}
+{"language": "hindi", "english": "remove lamps from cart", "romanised": "Lamps ko cart se remove karo"}
+{"language": "gujarati", "english": "remove shoes from cart", "romanised": "Shoes ne cart mathi remove karo"}
+{"language": "hindi", "english": "remove shoes from cart", "romanised": "Shoes ko cart se remove karo"}
+{"language": "gujarati", "english": "search for bottles", "romanised": "Bottles search karo"}
+{"language": "hindi", "english": "search for bottles", "romanised": "Bottles search karo"}
+{"language": "gujarati", "english": "search for lamps", "romanised": "Lamps search karo"}
+{"language": "hindi", "english": "search for lamps", "romanised": "Lamps search karo"}
+{"language": "gujarati", "english": "search for tables", "romanised": "Tables search karo"}
+{"language": "hindi", "english": "search for tables", "romanised": "Tables search karo"}
+{"language": "gujarati", "english": "see you", "romanised": "Aavjo"}
+{"language": "hindi", "english": "see you", "romanised": "Phir milte hain"}
+{"language": "gujarati", "english": "send me the bags", "romanised": "Mane bags moklo"}
+{"language": "hindi", "english": "send me the bags", "romanised": "Mujhe bags bhejo"}
+{"language": "gujarati", "english": "send me the glasses", "romanised": "Mane glasses moklo"}
+{"language": "hindi", "english": "send me the glasses", "romanised": "Mujhe glasses bhejo"}
+{"language": "gujarati", "english": "send me the headphones", "romanised": "Mane headphones moklo"}
+{"language": "hindi", "english": "send me the headphones", "romanised": "Mujhe headphones bhejo"}
+{"language": "gujarati", "english": "send me the speakers", "romanised": "Mane speakers moklo"}
+{"language": "hindi", "english": "send me the speakers", "romanised": "Mujhe speakers bhejo"}
+{"language": "gujarati", "english": "speakers are in stock", "romanised": "Speakers stock ma che"}
+{"language": "hindi", "english": "speakers are in stock", "romanised": "Speakers stock me hain"}
+{"language": "gujarati", "english": "the bottle is not new", "romanised": "Bottle navo nathi"}
+{"language": "hindi", "english": "the bottle is not new", "romanised": "Bottle naya nahi hai"}
+{"language": "gujarati", "english": "the bottles are good", "romanised": "Bottles sara che"}
+{"language": "hindi", "english": "the bottles are good", "romanised": "Bottles acche hain"}
+{"language": "gujarati", "english": "the box is good", "romanised": "Box good che"}
+{"language": "hindi", "english": "the box is good", "romanised": "Box good hai"}
+{"language": "gujarati", "english": "the box is not new", "romanised": "Box navo nathi"}
+{"language": "hindi", "english": "the box is not new", "romanised": "Box naya nahi hai"}
+{"language": "gujarati", "english": "the cable is best", "romanised": "Cable best che"}
+{"language": "hindi", "english": "the cable is best", "romanised": "Cable best hai"}
+{"language": "gujarati", "english": "the cable is large", "romanised": "Cable large che"}
+{"language": "hindi", "english": "the cable is large", "romanised": "Cable large hai"}
+{"language": "gujarati", "english": "the cables are not good", "romanised": "Cables sara nathi"}
+{"language": "hindi", "english": "the cables are not good", "romanised": "Cables acche nahi hain"}
+{"language": "gujarati", "english": "the camera is new", "romanised": "Camera navo che"}
+{"language": "hindi", "english": "the camera is new", "romanised": "Camera naya hai"}
+{"language": "gujarati", "english": "the camera is old", "romanised": "Camera old che"}
+{"language": "hindi", "english": "the camera is old", "romanised": "Camera old hai"}
+{"language": "gujarati", "english": "the camera is red", "romanised": "Camera red che"}
+{"language": "hindi", "english": "the camera is red", "romanised": "Camera red hai"}
+{"language": "gujarati", "english": "the cameras are good", "romanised": "Cameras sara che"}
+{"language": "hindi", "english": "the cameras are good", "romanised": "Cameras acche hain"}
+{"language": "gujarati", "english": "the chair is new", "romanised": "Chair navo che"}
+{"language": "hindi", "english": "the chair is new", "romanised": "Chair naya hai"}
+{"language": "gujarati", "english": "the chair is old", "romanised": "Chair old che"}
+{"language": "hindi", "english": "the chair is old", "romanised": "Chair old hai"}
+{"language": "gujarati", "english": "the chair is red", "romanised": "Chair red che"}
+{"language": "hindi", "english": "the chair is red", "romanised": "Chair red hai"}
+{"language": "gujarati", "english": "the charger is cheap", "romanised": "Charger cheap che"}
+{"language": "hindi", "english": "the charger is cheap", "romanised": "Charger cheap hai"}
+{"language": "gujarati", "english": "the charger is new", "romanised": "Charger navo che"}
+{"language": "hindi", "english": "the charger is new", "romanised": "Charger naya hai"}
+{"language": "gujarati", "english": "the color is heavy", "romanised": "Color heavy che"}
+{"language": "hindi", "english": "the color is heavy", "romanised": "Color heavy hai"}
+{"language": "gujarati", "english": "the dress is cheap", "romanised": "Dress cheap che"}
+{"language": "hindi", "english": "the dress is cheap", "romanised": "Dress cheap hai"}
+{"language": "gujarati", "english": "the dress is heavy", "romanised": "Dress heavy che"}
+{"language": "hindi", "english": "the dress is heavy", "romanised": "Dress heavy hai"}
+{"language": "gujarati", "english": "the dress is small", "romanised": "Dress small che"}
+{"language": "hindi", "english": "the dress is small", "romanised": "Dress small hai"}
+{"language": "gujarati", "english": "the gift is black", "romanised": "Gift black che"}
+{"language": "hindi", "english": "the gift is black", "romanised": "Gift black hai"}
+{"language": "gujarati", "english": "the gift is white", "romanised": "Gift white che"}
+{"language": "hindi", "english": "the gift is white", "romanised": "Gift white hai"}
+{"language": "gujarati", "english": "the item is black", "romanised": "Item black che"}
+{"language": "hindi", "english": "the item is black", "romanised": "Item black hai"}
+{"language": "gujarati", "english": "the item is good", "romanised": "Item good che"}
+{"language": "hindi", "english": "the item is good", "romanised": "Item good hai"}
+{"language": "gujarati", "english": "the item is heavy", "romanised": "Item heavy che"}
+{"language": "hindi", "english": "the item is heavy", "romanised": "Item heavy hai"}
+{"language": "gujarati", "english": "the jacket is large", "romanised": "Jacket large che"}
+{"language": "hindi", "english": "the jacket is large", "romanised": "Jacket large hai"}
+{"language": "gujarati", "english": "the keyboard is red", "romanised": "Keyboard red che"}
+{"language": "hindi", "english": "the keyboard is red", "romanised": "Keyboard red hai"}
+{"language": "gujarati", "english": "the keyboard is white", "romanised": "Keyboard white che"}
+{"language": "hindi", "english": "the keyboard is white", "romanised": "Keyboard white hai"}
+{"language": "gujarati", "english": "the lamp is heavy", "romanised": "Lamp heavy che"}
+{"language": "hindi", "english": "the lamp is heavy", "romanised": "Lamp heavy hai"}
+{"language": "gujarati", "english": "the offer is heavy", "romanised": "Offer heavy che"}
+{"language": "hindi", "english": "the offer is heavy", "romanised": "Offer heavy hai"}
+{"language": "gujarati", "english": "the oil is not new", "romanised": "Oil navo nathi"}
+{"language": "hindi", "english": "the oil is not new", "romanised": "Oil naya nahi hai"}
+{"language": "gujarati", "english": "the order is red", "romanised": "Order red che"}
+{"language": "hindi", "english": "the order is red", "romanised": "Order red hai"}
+{"language": "gujarati", "english": "the phones are good", "romanised": "Phones sara che"}
+{"language": "hindi", "english": "the phones are good", "romanised": "Phones acche hain"}
+{"language": "gujarati", "english": "the product is red", "romanised": "Product red che"}
+{"language": "hindi", "english": "the product is red", "romanised": "Product red hai"}
+{"language": "gujarati", "english": "the shirt is good", "romanised": "Shirt good che"}
+{"language": "hindi", "english": "the shirt is good", "romanised": "Shirt good hai"}
+{"language": "gujarati", "english": "the shirt is nice", "romanised": "Shirt nice che"}
+{"language": "hindi", "english": "the shirt is nice", "romanised": "Shirt nice hai"}
+{"language": "gujarati", "english": "the shirts are not good", "romanised": "Shirts sara nathi"}
+{"language": "hindi", "english": "the shirts are not good", "romanised": "Shirts acche nahi hain"}
+{"language": "gujarati", "english": "the shoe is black", "romanised": "Shoe black che"}
+{"language": "hindi", "english": "the shoe is black", "romanised": "Shoe black hai"}
+{"language": "gujarati", "english": "the speaker is nice", "romanised": "Speaker nice che"}
+{"language": "hindi", "english": "the speaker is nice", "romanised": "Speaker nice hai"}
+{"language": "gujarati", "english": "the toy is black", "romanised": "Toy black che"}
+{"language": "hindi", "english": "the toy is black", "romanised": "Toy black hai"}
+{"language": "gujarati", "english": "the toy is good", "romanised": "Toy good che"}
+{"language": "hindi", "english": "the toy is good", "romanised": "Toy good hai"}
+{"language": "gujarati", "english": "the toy is heavy", "romanised": "Toy heavy che"}
+{"language": "hindi", "english": "the toy is heavy", "romanised": "Toy heavy hai"}
+{"language": "gujarati", "english": "the toy is not new", "romanised": "Toy navo nathi"}
+{"language": "hindi", "english": "the toy is not new", "romanised": "Toy naya nahi hai"}
+{"language": "gujarati", "english": "the watch is small", "romanised": "Watch small che"}
+{"language": "hindi", "english": "the watch is small", "romanised": "Watch small hai"}
+{"language": "gujarati", "english": "the watches are not good", "romanised": "Watches sara nathi"}
+{"language": "hindi", "english": "the watches are not good", "romanised": "Watches acche nahi hain"}
+{"language": "gujarati", "english": "these are the bags", "romanised": "Aa badha bags che"}
+{"language": "hindi", "english": "these are the bags", "romanised": "Yeh sab bags hain"}
+{"language": "gujarati", "english": "these are the creams", "romanised": "Aa badha creams che"}
+{"language": "hindi", "english": "these are the creams", "romanised": "Yeh sab creams hain"}
+{"language": "gujarati", "english": "these are the shirts", "romanised": "Aa badha shirts che"}
+{"language": "hindi", "english": "these are the shirts", "romanised": "Yeh sab shirts hain"}
+{"language": "gujarati", "english": "these are the shoes", "romanised": "Aa badha shoes che"}
+{"language": "hindi", "english": "these are the shoes", "romanised": "Yeh sab shoes hain"}
+{"language": "gujarati", "english": "these are the tickets", "romanised": "Aa badha tickets che"}
+{"language": "hindi", "english": "these are the tickets", "romanised": "Yeh sab tickets hain"}
+{"language": "gujarati", "english": "this bag is not good", "romanised": "Aa bag saru nathi"}
+{"language": "hindi", "english": "this bag is not good", "romanised": "Yeh bag accha nahi hai"}
+{"language": "gujarati", "english": "this bag is too blue", "romanised": "Aa bag ghanu blue che"}
+{"language": "hindi", "english": "this bag is too blue", "romanised": "Yeh bag bahut blue hai"}
+{"language": "gujarati", "english": "this camera is too good", "romanised": "Aa camera ghanu good che"}
+{"language": "hindi", "english": "this camera is too good", "romanised": "Yeh camera bahut good hai"}
+{"language": "gujarati", "english": "this camera is too nice", "romanised": "Aa camera ghanu nice che"}
+{"language": "hindi", "english": "this camera is too nice", "romanised": "Yeh camera bahut nice hai"}
+{"language": "gujarati", "english": "this chair is too heavy", "romanised": "Aa chair ghanu heavy che"}
+{"language": "hindi", "english": "this chair is too heavy", "romanised": "Yeh chair bahut heavy hai"}
+{"language": "gujarati", "english": "this charger is too small", "romanised": "Aa charger ghanu small che"}
+{"language": "hindi", "english": "this charger is too small", "romanised": "Yeh charger bahut small hai"}
+{"language": "gujarati", "english": "this color is good", "romanised": "Aa color saru che"}
+{"language": "hindi", "english": "this color is good", "romanised": "Yeh color accha hai"}
+{"language": "gujarati", "english": "this dress is good", "romanised": "Aa dress saru che"}
+{"language": "hindi", "english": "this dress is good", "romanised": "Yeh dress accha hai"}
+{"language": "gujarati", "english": "this dress is too red", "romanised": "Aa dress ghanu red che"}
+{"language": "hindi", "english": "this dress is too red", "romanised": "Yeh dress bahut red hai"}
+{"language": "gujarati", "english": "this gift is too good", "romanised": "Aa gift ghanu good che"}
+{"language": "hindi", "english": "this gift is too good", "romanised": "Yeh gift bahut good hai"}
+{"language": "gujarati", "english": "this gift is too nice", "romanised": "Aa gift ghanu nice che"}
+{"language": "hindi", "english": "this gift is too nice", "romanised": "Yeh gift bahut nice hai"}
+{"language": "gujarati", "english": "this gift is too white", "romanised": "Aa gift ghanu white che"}
+{"language": "hindi", "english": "this gift is too white", "romanised": "Yeh gift bahut white hai"}
+{"language": "gujarati", "english": "this is a best keyboard", "romanised": "Aa ek best keyboard che"}
+{"language": "hindi", "english": "this is a best keyboard", "romanised": "Yeh ek best keyboard hai"}
+{"language": "gujarati", "english": "this is a best shoe", "romanised": "Aa ek best shoe che"}
+{"language": "hindi", "english": "this is a best shoe", "romanised": "Yeh ek best shoe hai"}
+{"language": "gujarati", "english": "this is a best watch", "romanised": "Aa ek best watch che"}
+{"language": "hindi", "english": "this is a best watch", "romanised": "Yeh ek best watch hai"}
+{"language": "gujarati", "english": "this is a black product", "romanised": "Aa ek black product che"}
+{"language": "hindi", "english": "this is a black product", "romanised": "Yeh ek black product hai"}
+{"language": "gujarati", "english": "this is a blue bottle", "romanised": "Aa ek blue bottle che"}
+{"language": "hindi", "english": "this is a blue bottle", "romanised": "Yeh ek blue bottle hai"}
+{"language": "gujarati", "english": "this is a box", "romanised": "Aa ek box che"}
+{"language": "hindi", "english": "this is a box", "romanised": "Yeh ek box hai"}
+{"language": "gujarati", "english": "this is a cheap chair", "romanised": "Aa ek cheap chair che"}
+{"language": "hindi", "english": "this is a cheap chair", "romanised": "Yeh ek cheap chair hai"}
+{"language": "gujarati", "english": "this is a cheap phone", "romanised": "Aa ek cheap phone che"}
+{"language": "hindi", "english": "this is a cheap phone", "romanised": "Yeh ek cheap phone hai"}
+{"language": "gujarati", "english": "this is a good hat", "romanised": "Aa ek good hat che"}
+{"language": "hindi", "english": "this is a good hat", "romanised": "Yeh ek good hat hai"}
+{"language": "gujarati", "english": "this is a good jacket", "romanised": "Aa ek good jacket che"}
+{"language": "hindi", "english": "this is a good jacket", "romanised": "Yeh ek good jacket hai"}
+{"language": "gujarati", "english": "this is a good laptop", "romanised": "Aa ek good laptop che"}
+{"language": "hindi", "english": "this is a good laptop", "romanised": "Yeh ek good laptop hai"}
+{"language": "gujarati", "english": "this is a heavy bottle", "romanised": "Aa ek heavy bottle che"}
+{"language": "hindi", "english": "this is a heavy bottle", "romanised": "Yeh ek heavy bottle hai"}
+{"language": "gujarati", "english": "this is a new hat", "romanised": "Aa ek new hat che"}
+{"language": "hindi", "english": "this is a new hat", "romanised": "Yeh ek new hat hai"}
+{"language": "gujarati", "english": "this is a new keyboard", "romanised": "Aa ek new keyboard che"}
+{"language": "hindi", "english": "this is a new keyboard", "romanised": "Yeh ek new keyboard hai"}
+{"language": "gujarati", "english": "this is a new table", "romanised": "Aa ek new table che"}
+{"language": "hindi", "english": "this is a new table", "romanised": "Yeh ek new table hai"}
+{"language": "gujarati", "english": "this is a nice hat", "romanised": "Aa ek nice hat che"}
+{"language": "hindi", "english": "this is a nice hat", "romanised": "Yeh ek nice hat hai"}
+{"language": "gujarati", "english": "this is a nice keyboard", "romanised": "Aa ek nice keyboard che"}
+{"language": "hindi", "english": "this is a nice keyboard", "romanised": "Yeh ek nice keyboard hai"}
+{"language": "gujarati", "english": "this is a nice phone", "romanised": "Aa ek nice phone che"}
+{"language": "hindi", "english": "this is a nice phone", "romanised": "Yeh ek nice phone hai"}
+{"language": "gujarati", "english": "this is a nice table", "romanised": "Aa ek nice table che"}
+{"language": "hindi", "english": "this is a nice table", "romanised": "Yeh ek nice table hai"}
+{"language": "gujarati", "english": "this is a old item", "romanised": "Aa ek old item che"}
+{"language": "hindi", "english": "this is a old item", "romanised": "Yeh ek old item hai"}
+{"language": "gujarati", "english": "this is a old jacket", "romanised": "Aa ek old jacket che"}
+{"language": "hindi", "english": "this is a old jacket", "romanised": "Yeh ek old jacket hai"}
+{"language": "gujarati", "english": "this is a red camera", "romanised": "Aa ek red camera che"}
+{"language": "hindi", "english": "this is a red camera", "romanised": "Yeh ek red camera hai"}
+{"language": "gujarati", "english": "this is a red hat", "romanised": "Aa ek red hat che"}
+{"language": "hindi", "english": "this is a red hat", "romanised": "Yeh ek red hat hai"}
+{"language": "gujarati", "english": "this is a red shoe", "romanised": "Aa ek red shoe che"}
+{"language": "hindi", "english": "this is a red shoe", "romanised": "Yeh ek red shoe hai"}
+{"language": "gujarati", "english": "this is a red watch", "romanised": "Aa ek red watch che"}
+{"language": "hindi", "english": "this is a red watch", "romanised": "Yeh ek red watch hai"}
+{"language": "gujarati", "english": "this is a ticket", "romanised": "Aa ek ticket che"}
+{"language": "hindi", "english": "this is a ticket", "romanised": "Yeh ek ticket hai"}
+{"language": "gujarati", "english": "this is a white camera", "romanised": "Aa ek white camera che"}
+{"language": "hindi", "english": "this is a white camera", "romanised": "Yeh ek white camera hai"}
+{"language": "gujarati", "english": "this is a white offer", "romanised": "Aa ek white offer che"}
+{"language": "hindi", "english": "this is a white offer", "romanised": "Yeh ek white offer hai"}
+{"language": "gujarati", "english": "this is a white watch", "romanised": "Aa ek white watch che"}
+{"language": "hindi", "english": "this is a white watch", "romanised": "Yeh ek white watch hai"}
+{"language": "gujarati", "english": "this item is good", "romanised": "Aa item saru che"}
+{"language": "hindi", "english": "this item is good", "romanised": "Yeh item accha hai"}
+{"language": "gujarati", "english": "this jacket is too heavy", "romanised": "Aa jacket ghanu heavy che"}
+{"language": "hindi", "english": "this jacket is too heavy", "romanised": "Yeh jacket bahut heavy hai"}
+{"language": "gujarati", "english": "this jacket is too red", "romanised": "Aa jacket ghanu red che"}
+{"language": "hindi", "english": "this jacket is too red", "romanised": "Yeh jacket bahut red hai"}
+{"language": "gujarati", "english": "this jacket is too white", "romanised": "Aa jacket ghanu white che"}
+{"language": "hindi", "english": "this jacket is too white", "romanised": "Yeh jacket bahut white hai"}
+{"language": "gujarati", "english": "this keyboard is too white", "romanised": "Aa keyboard ghanu white che"}
+{"language": "hindi", "english": "this keyboard is too white", "romanised": "Yeh keyboard bahut white hai"}
+{"language": "gujarati", "english": "this laptop is too good", "romanised": "Aa laptop ghanu good che"}
+{"language": "hindi", "english": "this laptop is too good", "romanised": "Yeh laptop bahut good hai"}
+{"language": "gujarati", "english": "this laptop is too new", "romanised": "Aa laptop ghanu new che"}
+{"language": "hindi", "english": "this laptop is too new", "romanised": "Yeh laptop bahut new hai"}
+{"language": "gujarati", "english": "this mixer is for you", "romanised": "Aa mixer tamaru che"}
+{"language": "hindi", "english": "this mixer is for you", "romanised": "Yeh mixer aapka hai"}
+{"language": "gujarati", "english": "this offer is best", "romanised": "Aa offer best che"}
+{"language": "hindi", "english": "this offer is best", "romanised": "Yeh offer best hai"}
+{"language": "gujarati", "english": "this offer is too blue", "romanised": "Aa offer ghanu blue che"}
+{"language": "hindi", "english": "this offer is too blue", "romanised": "Yeh offer bahut blue hai"}
+{"language": "gujarati", "english": "this order is for you", "romanised": "Aa order tamaru che"}
+{"language": "hindi", "english": "this order is for you", "romanised": "Yeh order aapka hai"}
+{"language": "gujarati", "english": "this order is too new", "romanised": "Aa order ghanu new che"}
+{"language": "hindi", "english": "this order is too new", "romanised": "Yeh order bahut new hai"}
+{"language": "gujarati", "english": "this phone is too white", "romanised": "Aa phone ghanu white che"}
+{"language": "hindi", "english": "this phone is too white", "romanised": "Yeh phone bahut white hai"}
+{"language": "gujarati", "english": "this size is good", "romanised": "Aa size saru che"}
+{"language": "hindi", "english": "this size is good", "romanised": "Yeh size accha hai"}
+{"language": "gujarati", "english": "this sofa is for you", "romanised": "Aa sofa tamaru che"}
+{"language": "hindi", "english": "this sofa is for you", "romanised": "Yeh sofa aapka hai"}
+{"language": "gujarati", "english": "this speaker is good", "romanised": "Aa speaker saru che"}
+{"language": "hindi", "english": "this speaker is good", "romanised": "Yeh speaker accha hai"}
+{"language": "gujarati", "english": "this speaker is too large", "romanised": "Aa speaker ghanu large che"}
+{"language": "hindi", "english": "this speaker is too large", "romanised": "Yeh speaker bahut large hai"}
+{"language": "gujarati", "english": "this speaker is too red", "romanised": "Aa speaker ghanu red che"}
+{"language": "hindi", "english": "this speaker is too red", "romanised": "Yeh speaker bahut red hai"}
+{"language": "gujarati", "english": "this table is too blue", "romanised": "Aa table ghanu blue che"}
+{"language": "hindi", "english": "this table is too blue", "romanised": "Yeh table bahut blue hai"}
+{"language": "gujarati", "english": "this toy is too white", "romanised": "Aa toy ghanu white che"}
+{"language": "hindi", "english": "this toy is too white", "romanised": "Yeh toy bahut white hai"}
+{"language": "gujarati", "english": "this wallet is good", "romanised": "Aa wallet saru che"}
+{"language": "hindi", "english": "this wallet is good", "romanised": "Yeh wallet accha hai"}
+{"language": "gujarati", "english": "this watch is too heavy", "romanised": "Aa watch ghanu heavy che"}
+{"language": "hindi", "english": "this watch is too heavy", "romanised": "Yeh watch bahut heavy hai"}
+{"language": "gujarati", "english": "wallets are in stock", "romanised": "Wallets stock ma che"}
+{"language": "hindi", "english": "wallets are in stock", "romanised": "Wallets stock me hain"}
+{"language": "gujarati", "english": "we have five cables", "romanised": "Amare paanch cables che"}
+{"language": "hindi", "english": "we have five cables", "romanised": "Hamare paas paanch cables hain"}
+{"language": "gujarati", "english": "we have five cameras", "romanised": "Amare paanch cameras che"}
+{"language": "hindi", "english": "we have five cameras", "romanised": "Hamare paas paanch cameras hain"}
+{"language": "gujarati", "english": "we have five orders", "romanised": "Amare paanch orders che"}
+{"language": "hindi", "english": "we have five orders", "romanised": "Hamare paas paanch orders hain"}
+{"language": "gujarati", "english": "we have ten cables", "romanised": "Amare das cables che"}
+{"language": "hindi", "english": "we have ten cables", "romanised": "Hamare paas das cables hain"}
+{"language": "gujarati", "english": "we have ten shoes", "romanised": "Amare das shoes che"}
+{"language": "hindi", "english": "we have ten shoes", "romanised": "Hamare paas das shoes hain"}
+{"language": "gujarati", "english": "we have three items", "romanised": "Amare tran items che"}
+{"language": "hindi", "english": "we have three items", "romanised": "Hamare paas teen items hain"}
+{"language": "gujarati", "english": "we have three toys", "romanised": "Amare tran toys che"}
+{"language": "hindi", "english": "we have three toys", "romanised": "Hamare paas teen toys hain"}
+{"language": "gujarati", "english": "we have two keyboards", "romanised": "Amare be keyboards che"}
+{"language": "hindi", "english": "we have two keyboards", "romanised": "Hamare paas do keyboards hain"}
+{"language": "gujarati", "english": "we have two toys", "romanised": "Amare be toys che"}
+{"language": "hindi", "english": "we have two toys", "romanised": "Hamare paas do toys hain"}
+{"language": "gujarati", "english": "where are the bags", "romanised": "Bags kyaan che?"}
+{"language": "hindi", "english": "where are the bags", "romanised": "Bags kahan hain?"}
+{"language": "gujarati", "english": "where are the gifts", "romanised": "Gifts kyaan che?"}
+{"language": "hindi", "english": "where are the gifts", "romanised": "Gifts kahan hain?"}
+{"language": "gujarati", "english": "where are the glasses", "romanised": "Glasses kyaan che?"}
+{"language": "hindi", "english": "where are the glasses", "romanised": "Glasses kahan hain?"}
+{"language": "gujarati", "english": "where are the shirts", "romanised": "Shirts kyaan che?"}
+{"language": "hindi", "english": "where are the shirts", "romanised": "Shirts kahan hain?"}
+{"language": "gujarati", "english": "where is the charger", "romanised": "Charger kyaan che?"}
+{"language": "hindi", "english": "where is the charger", "romanised": "Charger kahan hai?"}
+{"language": "gujarati", "english": "where is the snack", "romanised": "Snack kyaan che?"}
+{"language": "hindi", "english": "where is the snack", "romanised": "Snack kahan hai?"}

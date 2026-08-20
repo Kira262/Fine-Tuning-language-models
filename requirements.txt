@@ -1,0 +1,11 @@
+# CPU training stack for Falcon-H1-Tiny-90M-Instruct.
+# Do not install mamba-ssm / causal-conv1d — those are CUDA kernels.
+# Transformers has a PyTorch Mamba fallback that runs on CPU.
+torch>=2.2.0
+transformers>=4.51.0
+datasets>=3.0.0
+trl>=0.17.0
+accelerate>=1.2.0
+evaluate>=0.4.3
+sacrebleu>=2.4.0
+huggingface_hub>=0.26.0
