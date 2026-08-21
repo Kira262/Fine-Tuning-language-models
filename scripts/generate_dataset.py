@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SEED_PATH = ROOT / "data" / "seed.jsonl"
+NATURAL_PATH = ROOT / "data" / "natural_seed.jsonl"
 VOCAB_PATH = ROOT / "data" / "vocab.json"
 OUT_DIR = ROOT / "data" / "splits"
 
@@ -277,6 +278,171 @@ NUMBER_TEMPLATES = [
     },
 ]
 
+COMPOUND_TEMPLATES = [
+    {
+        "en": "I want to buy {num1_en} {noun1} and {num2_en} {noun2}",
+        "gu": "Mane {num1_gu} {noun1} ane {num2_gu} {noun2} joiye. Please available items batavo",
+        "hi": "Mujhe {num1_hi} {noun1} aur {num2_hi} {noun2} chahiye. Please available items dikhao",
+    },
+    {
+        "en": "I want to buy {num1_en} {noun1} and {num2_en} {noun2} can you show me the available products?",
+        "gu": "Mane {num1_gu} {noun1} ane {num2_gu} {noun2} joiye\n\nPlease available items batavo",
+        "hi": "Mujhe {num1_hi} {noun1} aur {num2_hi} {noun2} chahiye\n\nPlease available items dikhao",
+    },
+]
+
+
+def catalog_variants(prefix: str, colors: list[str], groups: list[str], sizes: list[str]) -> str:
+    lines: list[str] = []
+    sku_n = 1
+    for group in groups[:2]:
+        lines.append(f"  [{group}]")
+        for j, color in enumerate(colors[:2]):
+            sku = f"{prefix}-{sku_n:02d}"
+            size = sizes[j % len(sizes)]
+            lines.append(f"    {sku} — {color} | Size: {size}")
+            sku_n += 1
+    return "\n".join(lines)
+
+
+def catalog_listing_reply(category: str, vocab: dict, language: str) -> str:
+    cat_cap = cap(category)
+    colors = vocab["colors"]
+    color_str = ", ".join(colors[:4])
+    prefix = vocab["sku_prefixes"][0]
+    variants = catalog_variants(prefix, colors, vocab["design_groups"], vocab["sizes"])
+    if language == "gujarati":
+        menu = (
+            "Tame su karvu chho?\n"
+            "- Design ane features\n"
+            "- Pricing ane MOQ\n"
+            "- Cart ma add karo\n\n"
+            "Please mane kaho kem proceed karvu"
+        )
+    else:
+        menu = (
+            "Aap kya karna chahte hain?\n"
+            "- Design aur features\n"
+            "- Pricing aur MOQ\n"
+            "- Cart me add karo\n\n"
+            "Please mujhe kaho kaise proceed karna hai"
+        )
+    return (
+        f"*{cat_cap}*\n\n"
+        f"*Available Colours:* {color_str}\n\n"
+        f"*Variants:*\n{variants}\n\n"
+        f"{menu}"
+    )
+
+
+def catalog_colours_reply(category: str, vocab: dict, language: str) -> str:
+    cat_cap = cap(category)
+    color_str = ", ".join(vocab["colors"][:6])
+    if language == "gujarati":
+        ask = "Please mane exact item ane quantity kaho"
+    else:
+        ask = "Please mujhe exact item aur quantity kaho"
+    return f"*{cat_cap} — Available Colours*\n\n{color_str}\n\n{ask}"
+
+
+def catalog_sizes_colours_reply(category: str, vocab: dict, language: str) -> str:
+    cat_cap = cap(category)
+    colors = vocab["colors"]
+    sizes = vocab["sizes"]
+    prefix = vocab["sku_prefixes"][1] if len(vocab["sku_prefixes"]) > 1 else vocab["sku_prefixes"][0]
+    variants = catalog_variants(prefix, colors, vocab["design_groups"], sizes)
+    if language == "gujarati":
+        title = f"*{cat_cap} — Sizes ane Colours*"
+        ask = "Please mane exact item ane quantity kaho"
+    else:
+        title = f"*{cat_cap} — Sizes aur Colours*"
+        ask = "Please mujhe exact item aur quantity kaho"
+    return f"{title}\n\n*Variants:*\n{variants}\n\n{ask}"
+
+
+def catalog_features_reply(category: str, language: str) -> str:
+    cat_cap = cap(category)
+    if language == "gujarati":
+        ask = "Please mane exact item ane quantity kaho"
+    else:
+        ask = "Please mujhe exact item aur quantity kaho"
+    return (
+        f"*{cat_cap} — Design & Features*\n\n"
+        "*Key Features:*\n"
+        "  • Premium finish\n"
+        "  • Unique shapes\n"
+        "  • Customisation available\n\n"
+        f"{ask}"
+    )
+
+
+def catalog_cart_reply(category: str, vocab: dict, language: str) -> str:
+    prefix = vocab["sku_prefixes"][0]
+    color = vocab["colors"][0]
+    group = vocab["design_groups"][0]
+    if language == "gujarati":
+        return (
+            f"Sure! Please mane exact {category} kaho "
+            f'(e.g. {prefix}-01 {color} {group}) ane quantity kaho'
+        )
+    return (
+        f"Sure! Please mujhe exact {category} kaho "
+        f'(e.g. {prefix}-01 {color} {group}) aur quantity kaho'
+    )
+
+
+def expand_catalog(vocab: dict) -> list[dict[str, str]]:
+    """Medium catalog listings: header, colours, 3–4 SKUs, next-step menu."""
+    rows: list[dict[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+
+    def add(language: str, english: str, romanised: str) -> None:
+        key = (language, english)
+        if key in seen:
+            return
+        seen.add(key)
+        rows.append(pair(language, english, romanised))
+
+    for category in vocab["categories"]:
+        listing_gu = catalog_listing_reply(category, vocab, "gujarati")
+        listing_hi = catalog_listing_reply(category, vocab, "hindi")
+        for en in (
+            f"What are the {category}?",
+            f"show me the available {category}",
+            f"do you have the list of {category}?",
+            f"please show me the available {category}",
+        ):
+            add("gujarati", en, listing_gu)
+            add("hindi", en, listing_hi)
+
+        colours_gu = catalog_colours_reply(category, vocab, "gujarati")
+        colours_hi = catalog_colours_reply(category, vocab, "hindi")
+        for en in (
+            f"Just show me the colours for {category}",
+            f"what colours do {category} come in",
+        ):
+            add("gujarati", en, colours_gu)
+            add("hindi", en, colours_hi)
+
+        sizes_gu = catalog_sizes_colours_reply(category, vocab, "gujarati")
+        sizes_hi = catalog_sizes_colours_reply(category, vocab, "hindi")
+        add("gujarati", f"Show me sizes and colours for {category}", sizes_gu)
+        add("hindi", f"Show me sizes and colours for {category}", sizes_hi)
+
+        feat_gu = catalog_features_reply(category, "gujarati")
+        feat_hi = catalog_features_reply(category, "hindi")
+        add("gujarati", f"Know about design and features of {category}", feat_gu)
+        add("hindi", f"Know about design and features of {category}", feat_hi)
+
+        cart_gu = catalog_cart_reply(category, vocab, "gujarati")
+        cart_hi = catalog_cart_reply(category, vocab, "hindi")
+        add("gujarati", f"I want to add {category} to cart", cart_gu)
+        add("hindi", f"I want to add {category} to cart", cart_hi)
+        add("gujarati", f"Please tell me the exact {category} item and quantity", cart_gu)
+        add("hindi", f"Please tell me the exact {category} item and quantity", cart_hi)
+
+    return rows
+
 
 def cap(word: str) -> str:
     return word[:1].upper() + word[1:] if word else word
@@ -350,6 +516,52 @@ def expand(vocab: dict) -> list[dict[str, str]]:
                     fill(tmpl["hi"], num_hi=num["hi"], noun=noun),
                 )
 
+    compound_nouns = vocab["nouns_plural"][:8]
+    compound_nums = vocab["numbers"][:4]
+    for i, num1 in enumerate(compound_nums):
+        for j, num2 in enumerate(compound_nums):
+            if i == j:
+                continue
+            for noun1 in compound_nouns:
+                for noun2 in compound_nouns:
+                    if noun1 == noun2:
+                        continue
+                    for tmpl in COMPOUND_TEMPLATES:
+                        add(
+                            "gujarati",
+                            fill(
+                                tmpl["en"],
+                                num1_en=num1["en"],
+                                noun1=noun1,
+                                num2_en=num2["en"],
+                                noun2=noun2,
+                            ),
+                            fill(
+                                tmpl["gu"],
+                                num1_gu=num1["gu"],
+                                noun1=noun1,
+                                num2_gu=num2["gu"],
+                                noun2=noun2,
+                            ),
+                        )
+                        add(
+                            "hindi",
+                            fill(
+                                tmpl["en"],
+                                num1_en=num1["en"],
+                                noun1=noun1,
+                                num2_en=num2["en"],
+                                noun2=noun2,
+                            ),
+                            fill(
+                                tmpl["hi"],
+                                num1_hi=num1["hi"],
+                                noun1=noun1,
+                                num2_hi=num2["hi"],
+                                noun2=noun2,
+                            ),
+                        )
+
     return rows
 
 
@@ -405,17 +617,19 @@ def split_by_english(
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--seed", type=int, default=42, help="Shuffle seed for the split")
-    parser.add_argument("--max-pairs", type=int, default=8000, help="Cap total pairs after merge")
+    parser.add_argument("--max-pairs", type=int, default=12000, help="Cap total pairs after merge")
     args = parser.parse_args()
 
     vocab = json.loads(VOCAB_PATH.read_text(encoding="utf-8"))
     seed_rows = load_seed(SEED_PATH)
-    generated = expand(vocab)
+    natural_rows = load_seed(NATURAL_PATH) if NATURAL_PATH.exists() else []
+    generated_short = expand(vocab)
+    generated_catalog = expand_catalog(vocab)
 
-    # Gold seed first so it survives the cap.
+    # Seed + natural + catalog first so they survive the cap; short templates fill the rest.
     merged: list[dict[str, str]] = []
     seen: set[tuple[str, str]] = set()
-    for row in seed_rows + generated:
+    for row in seed_rows + natural_rows + generated_catalog + generated_short:
         key = (row["language"], row["english"])
         if key in seen:
             continue
@@ -423,21 +637,23 @@ def main() -> None:
         merged.append(row)
 
     if len(merged) > args.max_pairs:
-        # Keep all seed rows, sample the rest by English sentence.
         seed_keys = {row["english"] for row in seed_rows}
-        extra = [row for row in merged if row["english"] not in seed_keys]
+        natural_keys = {row["english"] for row in natural_rows}
+        catalog_keys = {row["english"] for row in generated_catalog}
+        keep_keys = seed_keys | natural_keys | catalog_keys
+        kept = [row for row in merged if row["english"] in keep_keys]
+        extra = [row for row in merged if row["english"] not in keep_keys]
         grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
         for row in extra:
             grouped[row["english"]].append(row)
         keys = sorted(grouped)
         rng = random.Random(args.seed)
         rng.shuffle(keys)
-        kept = list(seed_rows)
         for key in keys:
             if len(kept) >= args.max_pairs:
                 break
             kept.extend(grouped[key])
-        merged = kept[: args.max_pairs]
+        merged = kept
 
     train, val, test = split_by_english(merged, seed=args.seed)
     write_jsonl(OUT_DIR / "train.jsonl", train)
@@ -445,7 +661,9 @@ def main() -> None:
     write_jsonl(OUT_DIR / "test.jsonl", test)
 
     print(f"seed pairs:      {len(seed_rows)}")
-    print(f"generated extra: {len(generated)}")
+    print(f"natural pairs:   {len(natural_rows)}")
+    print(f"catalog extra:   {len(generated_catalog)}")
+    print(f"short extra:     {len(generated_short)}")
     print(f"merged total:    {len(merged)}")
     print(f"unique English:  {len({row['english'] for row in merged})}")
     print(f"train: {len(train)}  val: {len(val)}  test: {len(test)}")

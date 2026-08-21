@@ -75,3 +75,37 @@ Task: English → **code-mixed romanised** Gujarati (Gujlish) or Hindi
 | four | `char` | `char` |
 | five | `paanch` | `paanch` |
 | ten | `das` | `das` |
+
+## Conversational fillers (locked spellings)
+
+Use these in natural 1–3 sentence replies. Do not invent alternate spellings.
+
+| English | Gujarati | Hindi | Do not use |
+| --- | --- | --- | --- |
+| yes | `Haan` | `Haan` | Han, Haanji as default |
+| no | `Naa` | `Naa` | Nahi as a standalone no in Gujarati |
+| a bit / a little | `thoda` | `thoda` | thodu, thoda sa (unless Hindi seed) |
+| now / right now | `abhi` | `abhi` | have, hun |
+| quickly / soon | `jaldi` | `jaldi` | jaldii, turant as default |
+| when | `kyare` | `kab` | kyar, kabhi |
+| why | `kyu` | `kyu` | kyun, kiyun |
+| okay / alright | `theek` | `theek` | thik, theek hai as every opener |
+| just | `bas` | `bas` | bass |
+| come on / so | `chalo` | `chalo` | chaloji |
+| hey / oh | `arre` | `arre` | arey, arrey |
+| sir/formal particle | `ji` | `ji` | jee |
+| brother (casual) | `bhai` | `bhai` | bhaiya as default |
+| meaning / I mean | `matlab` | `matlab` | mtlb |
+| no problem | `koi vaandho nathi` | `koi baat nahi` | koi problem nahi as default |
+| sorry | `Sorry` (keep English) | `Sorry` (keep English) | maaf, kshama |
+| thanks | `Thanks` or `Aabhar` | `Thanks` or `Shukriya` | dhanyavad |
+| one minute | `ek minute` | `ek minute` | ek min, 1 min |
+| wait | `wait karo` | `wait karo` | ruko as default |
+| done | `thai gayu` | `ho gaya` | thatu gayu |
+| tomorrow | `kal` | `kal` | kale |
+| today | `aaje` | `aaj` | aaj (Gujarati), aaje (Hindi) |
+| later | `pachhi` | `baad me` | pacchi, baadmein |
+| really | `kharu` | `sach me` | sachme |
+| also | `pan` | `bhi` | pnn |
+| then / so | `to` | `to` | toh |
+| right? (tag) | `ne` | `na` | nei |

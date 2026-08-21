@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Full SFT of Falcon-H1-Tiny-90M-Instruct on CPU.
+"""Full SFT of SmolLM2-135M-Instruct on NVIDIA GPU (RTX 3050/3060).
 
 Why full fine-tune, not LoRA:
-  90M fits in laptop RAM. This task rewrites generation style
-  (English → Gujlish/Hinglish). Falcon-H1 LoRA must skip conv1d and
-  out_proj (Mamba kernel bypasses adapters), so LoRA would freeze too
-  much of the hybrid mixer.
+  135M fits in 4GB VRAM. This task rewrites generation style
+  (English → Gujlish/Hinglish). Full SFT is simpler and uses the GPU.
 
-Why fp32:
-  CPU AMP (bf16/fp16) is unreliable. Skip mamba-ssm / causal-conv1d;
-  Transformers' PyTorch Mamba fallback runs on CPU.
+Why fp32 master weights + bf16/fp16 compute:
+  GradScaler (fp16 AMP) cannot unscale FP16 gradients. Keep parameters
+  in fp32 and let the Trainer autocast the forward/backward. Ampere
+  (RTX 3050) uses bf16 when PyTorch reports it; otherwise fp16.
+  SmolLM2 is a Llama transformer; SDPA fused attention runs on CUDA.
 """
 
 from __future__ import annotations
@@ -28,6 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from chat_format import MODEL_ID, to_messages  # noqa: E402
+from runtime import configure_cuda, training_precision  # noqa: E402
 
 TOKENIZER_PROBE = ["badha", "che", "tamaru", "kyaan", "chahiye", "hain"]
 
@@ -37,12 +38,13 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--model-id", default=MODEL_ID)
     parser.add_argument("--train-file", type=Path, default=ROOT / "data" / "splits" / "train.jsonl")
     parser.add_argument("--val-file", type=Path, default=ROOT / "data" / "splits" / "val.jsonl")
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "checkpoints" / "falcon-h1-tiny-romanised")
+    parser.add_argument("--output-dir", type=Path, default=ROOT / "checkpoints" / "smollm2-135m-romanised")
     parser.add_argument("--epochs", type=float, default=3.0)
     parser.add_argument("--lr", type=float, default=1e-4)
-    parser.add_argument("--max-length", type=int, default=256)
-    parser.add_argument("--batch-size", type=int, default=1)
-    parser.add_argument("--grad-accum", type=int, default=8)
+    parser.add_argument("--max-length", type=int, default=512)
+    # SmolLM2 is a Llama transformer: batch 16 fits a 4GB 3050 at seq 512. OOM → --batch-size 8.
+    parser.add_argument("--batch-size", type=int, default=16)
+    parser.add_argument("--grad-accum", type=int, default=1)
     parser.add_argument("--logging-steps", type=int, default=20)
     parser.add_argument("--eval-steps", type=int, default=200)
     parser.add_argument(
@@ -57,6 +59,17 @@ def parse_args() -> argparse.Namespace:
         default=-1,
         help="Stop after N optimizer steps. -1 means use --epochs instead.",
     )
+    parser.add_argument(
+        "--resume-from-checkpoint",
+        type=Path,
+        default=None,
+        help="Continue an interrupted run from this checkpoint (keeps optimizer and LR).",
+    )
+    parser.add_argument(
+        "--cpu",
+        action="store_true",
+        help="Train on CPU in fp32 (skip CUDA).",
+    )
     return parser.parse_args()
 
 
@@ -70,7 +83,7 @@ def probe_tokenizer(tokenizer) -> None:
 def load_jsonl_as_prompt_completion(path: Path, tokenizer):
     """Build prompt/completion rows so TRL can mask the prompt.
 
-    Falcon-H1's chat template has no `{% generation %}` markers, so
+    SmolLM2's chat template has no `{% generation %}` markers, so
     `assistant_only_loss` cannot be patched. Prompt-completion format
     still trains only on the romanised target.
     """
@@ -90,7 +103,7 @@ def load_jsonl_as_prompt_completion(path: Path, tokenizer):
     return dataset.map(attach, remove_columns=dataset.column_names)
 
 
-def make_sft_config(args: argparse.Namespace) -> SFTConfig:
+def make_sft_config(args: argparse.Namespace, precision: dict) -> SFTConfig:
     # Transformers 5.x dropped warmup_ratio. warmup_steps may be an int, or a
     # float in [0, 1) meaning "this fraction of total steps".
     kwargs = {
@@ -108,17 +121,15 @@ def make_sft_config(args: argparse.Namespace) -> SFTConfig:
         "save_strategy": "steps",
         "save_steps": args.save_steps,
         "save_total_limit": 4,
-        "bf16": False,
-        "fp16": False,
+        **precision,
         "max_length": args.max_length,
-        # Falcon chat template cannot use assistant_only_loss (no {% generation %}
+        # SmolLM2 chat template cannot use assistant_only_loss (no {% generation %}
         # markers). Prompt-completion rows + this flag mask the user prompt.
         "completion_only_loss": True,
         "assistant_only_loss": False,
-        "dataloader_num_workers": 0,
         "report_to": "none",
         "seed": 42,
-        "use_cpu": True,
+        "dataloader_num_workers": 0 if precision.get("use_cpu") else 2,
         "gradient_checkpointing": False,
         # Off so save_steps can be smaller than eval_steps.
         "load_best_model_at_end": False,
@@ -150,13 +161,26 @@ def make_trainer(model, tokenizer, sft_config, train_dataset, eval_dataset) -> S
 
 def main() -> None:
     args = parse_args()
+    if args.cpu:
+        print("Training on CPU (fp32)")
+    elif not torch.cuda.is_available():
+        raise SystemExit("CUDA is not available. Pass --cpu to train on CPU.")
+    else:
+        configure_cuda()
+        print(f"CUDA device: {torch.cuda.get_device_name(0)}")
+
+    precision = training_precision(args.cpu)
+    print(f"Mixed precision: {precision}")
+
     if not args.train_file.exists():
         raise SystemExit(
             f"Missing {args.train_file}. Run: python scripts/generate_dataset.py"
         )
 
     print(f"Loading tokenizer and model: {args.model_id}")
-    if Path(args.model_id).exists():
+    if args.resume_from_checkpoint is not None:
+        print(f"Resuming optimizer/scheduler from {args.resume_from_checkpoint}")
+    elif Path(args.model_id).exists():
         print("Continuing from local weights with a fresh optimizer/scheduler.")
         print("(A full HF resume would keep the old cosine LR, which is already ~0.)")
     tokenizer = AutoTokenizer.from_pretrained(args.model_id)
@@ -165,18 +189,20 @@ def main() -> None:
 
     probe_tokenizer(tokenizer)
 
+    # FP32 master weights. Loading in fp16 + Trainer fp16=True makes GradScaler
+    # raise: ValueError: Attempting to unscale FP16 gradients.
     try:
         model = AutoModelForCausalLM.from_pretrained(
             args.model_id,
-            dtype=torch.float32,
             low_cpu_mem_usage=True,
+            attn_implementation="sdpa",
         )
-    except TypeError:
+    except (TypeError, ValueError):
         model = AutoModelForCausalLM.from_pretrained(
             args.model_id,
-            torch_dtype=torch.float32,
             low_cpu_mem_usage=True,
         )
+    model = model.to(dtype=torch.float32)
     model.config.use_cache = False
     if getattr(model.config, "pad_token_id", None) is None:
         model.config.pad_token_id = tokenizer.pad_token_id
@@ -190,9 +216,10 @@ def main() -> None:
     print("Example prompt:\n", train_dataset[0]["prompt"])
     print("Example completion:\n", train_dataset[0]["completion"])
 
-    sft_config = make_sft_config(args)
+    sft_config = make_sft_config(args, precision)
     trainer = make_trainer(model, tokenizer, sft_config, train_dataset, eval_dataset)
-    trainer.train()
+    resume = str(args.resume_from_checkpoint) if args.resume_from_checkpoint else None
+    trainer.train(resume_from_checkpoint=resume)
     trainer.save_model(str(args.output_dir))
     tokenizer.save_pretrained(str(args.output_dir))
     print(f"Saved checkpoint to {args.output_dir}")

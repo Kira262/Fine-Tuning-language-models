@@ -13,7 +13,7 @@ LANGUAGE_LABELS = {
     "hindi": "Hindi",
 }
 
-MODEL_ID = "tiiuae/Falcon-H1-Tiny-90M-Instruct"
+MODEL_ID = "HuggingFaceTB/SmolLM2-135M-Instruct"
 
 
 def user_prompt(language: str, english: str) -> str:

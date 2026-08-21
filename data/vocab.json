@@ -39,7 +39,9 @@
     "soaps",
     "creams",
     "oils",
-    "fans"
+    "fans",
+    "bangles",
+    "bracelets"
   ],
   "nouns_singular": [
     "product",
@@ -124,5 +126,40 @@
       "gu": "das",
       "hi": "das"
     }
+  ],
+  "categories": [
+    "products",
+    "items",
+    "kits",
+    "boxes",
+    "bags",
+    "gifts",
+    "watches",
+    "shoes"
+  ],
+  "colors": [
+    "Blue",
+    "Green",
+    "Pink",
+    "Purple",
+    "Cream",
+    "Teal",
+    "Orange",
+    "Brown"
+  ],
+  "sku_prefixes": [
+    "ITEM",
+    "KIT",
+    "BOX"
+  ],
+  "design_groups": [
+    "Classic",
+    "Wide",
+    "Compact"
+  ],
+  "sizes": [
+    "7 x 8 inch",
+    "10.5 x 8.5 x 3.5 inch",
+    "12 x 8 x 5 inch"
   ]
 }

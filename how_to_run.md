@@ -1,14 +1,25 @@
 python3 -m venv .language
 source .language/bin/activate
+# CUDA torch first (RTX 3050). cu121 if cu124 does not match your driver.
+pip install torch --index-url https://download.pytorch.org/whl/cu124
 pip install -r requirements.txt
+python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'no GPU')"
 
-python scripts/generate_dataset.py   # already done; rerun if you edit seed/vocab
-python scripts/train.py              # ~1–4 hours on CPU, writes checkpoints/falcon-h1-tiny-romanised
-python scripts/infer.py --language gujarati --text "where are the products"
-python scripts/eval.py
+python scripts/generate_dataset.py   # rerun after seed/natural_seed/vocab/catalog edits
+python scripts/train.py              # GPU bf16 + SDPA; minutes on RTX 3050. OOM → --batch-size 8
+# Continue from checkpoint-800 on the natural conversational mix (fresh LR; do not --resume-from-checkpoint):
+python scripts/train.py \
+  --model-id checkpoints/smollm2-135m-romanised-long/checkpoint-800 \
+  --output-dir checkpoints/smollm2-135m-romanised-natural \
+  --lr 5e-5 \
+  --max-steps 900 \
+  --save-steps 150
+python scripts/infer.py --model checkpoints/smollm2-135m-romanised-natural --language gujarati --text "has my order shipped yet?"
+python scripts/eval.py --model checkpoints/smollm2-135m-romanised-natural
+# CPU fallback if needed: python scripts/train.py --cpu
 
 ## RUN the test manually
-python scripts/infer.py --model checkpoints/falcon-h1-tiny-romanised-s500/checkpoint-350 --language gujarati
+python scripts/infer.py --model checkpoints/smollm2-135m-romanised-natural --language gujarati
 
 
 

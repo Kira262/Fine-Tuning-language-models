@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Held-out exact match + chrF for the romanised converter."""
+"""Held-out exact match + chrF for the romanised converter (CUDA)."""
 
 from __future__ import annotations
 
@@ -10,14 +10,15 @@ from pathlib import Path
 
 import torch
 from sacrebleu.metrics import CHRF
-from transformers import AutoModelForCausalLM, AutoTokenizer
+from transformers import AutoTokenizer
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from chat_format import MODEL_ID, to_messages  # noqa: E402
+from runtime import configure_cuda, inference_dtype, load_causal_lm  # noqa: E402
 
-DEFAULT_CHECKPOINT = ROOT / "checkpoints" / "falcon-h1-tiny-romanised"
+DEFAULT_CHECKPOINT = ROOT / "checkpoints" / "smollm2-135m-romanised-natural"
 
 
 def parse_args() -> argparse.Namespace:
@@ -27,7 +28,7 @@ def parse_args() -> argparse.Namespace:
         default=str(DEFAULT_CHECKPOINT if DEFAULT_CHECKPOINT.exists() else MODEL_ID),
     )
     parser.add_argument("--test-file", type=Path, default=ROOT / "data" / "splits" / "test.jsonl")
-    parser.add_argument("--max-new-tokens", type=int, default=40)
+    parser.add_argument("--max-new-tokens", type=int, default=160)
     parser.add_argument("--limit", type=int, default=0, help="Evaluate only the first N rows (0 = all)")
     parser.add_argument(
         "--predictions-out",
@@ -73,6 +74,7 @@ def generate(tokenizer, model, language: str, english: str, max_new_tokens: int)
         return_dict=True,
         return_tensors="pt",
     )
+    inputs = {key: value.to(model.device) for key, value in inputs.items()}
     input_len = inputs["input_ids"].shape[-1]
     with torch.inference_mode():
         outputs = model.generate(
@@ -85,6 +87,11 @@ def generate(tokenizer, model, language: str, english: str, max_new_tokens: int)
 
 
 def main() -> None:
+    if not torch.cuda.is_available():
+        raise SystemExit("CUDA is not available. This GPU pack requires an NVIDIA GPU.")
+
+    configure_cuda()
+
     args = parse_args()
     if not args.test_file.exists():
         raise SystemExit(
@@ -96,11 +103,8 @@ def main() -> None:
     tokenizer = AutoTokenizer.from_pretrained(args.model)
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
-    model = AutoModelForCausalLM.from_pretrained(
-        args.model,
-        torch_dtype=torch.float32,
-        low_cpu_mem_usage=True,
-    )
+    dtype = inference_dtype(force_cpu=False)
+    model = load_causal_lm(args.model, dtype, torch.device("cuda"))
     model.eval()
     if getattr(model.config, "pad_token_id", None) is None:
         model.config.pad_token_id = tokenizer.pad_token_id
