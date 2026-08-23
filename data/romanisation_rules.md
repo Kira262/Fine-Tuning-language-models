@@ -38,6 +38,9 @@ Task: English → **code-mixed romanised** Gujarati (Gujlish) or Hindi
 | send | `moklo` | moklo, mokil |
 | buy | `kharido` | kharidlo |
 | please | `Please` (keep English) | krupaya |
+| which one | `kayu` | kai, kevu |
+| like / prefer | `pasand` | game (unless an existing like-seed) |
+| you (dative, to you) | `tamne` | tame (unless nominative) |
 
 ## Hindi (locked spellings)
 
@@ -65,6 +68,8 @@ Task: English → **code-mixed romanised** Gujarati (Gujlish) or Hindi
 | send | `bhejo` | bhej do |
 | buy | `kharido` | kharid lo |
 | please | `Please` (keep English) | kripya |
+| which one | `kaunsa` / `kaunsi` | konsa, kaun |
+| like / prefer | `pasand` | pasandida, accha lagta |
 
 ## Numbers (when converted)
 

@@ -17,12 +17,30 @@ def cuda_ok() -> bool:
     return torch.cuda.is_available()
 
 
-def describe_device(force_cpu: bool = False) -> str:
-    if force_cpu or not cuda_ok():
-        return "cpu"
+def require_cuda() -> torch.device:
+    """Fail hard if CUDA is missing. This project never trains or infers on CPU."""
+    if not cuda_ok():
+        raise SystemExit("CUDA is not available. GPU-only: install a CUDA PyTorch build.")
+    torch.cuda.set_device(0)
+    device = torch.device("cuda:0")
+    if device.type != "cuda":
+        raise SystemExit("Refusing to run on CPU. GPU is required.")
+    return device
+
+
+def describe_device() -> str:
+    require_cuda()
     props = torch.cuda.get_device_properties(0)
     gib = props.total_memory / (1024**3)
     return f"cuda:0 ({props.name}, {gib:.1f} GiB)"
+
+
+def assert_on_cuda(model, what: str = "model") -> None:
+    device = next(model.parameters()).device
+    if device.type != "cuda":
+        raise SystemExit(f"{what} is on {device}, not CUDA. Refusing CPU.")
+    allocated = torch.cuda.memory_allocated() / (1024**3)
+    print(f"{what} device: {device}  VRAM allocated: {allocated:.2f} GiB")
 
 
 def skip_native_triton_without_c_compiler() -> None:
@@ -47,26 +65,24 @@ def skip_native_triton_without_c_compiler() -> None:
     )
 
 
-def configure_cuda() -> None:
-    if not cuda_ok():
-        return
+def configure_cuda() -> torch.device:
+    device = require_cuda()
     skip_native_triton_without_c_compiler()
     torch.backends.cuda.matmul.allow_tf32 = True
     torch.backends.cudnn.allow_tf32 = True
+    return device
 
 
-def training_precision(force_cpu: bool) -> dict:
-    """SFTConfig mixed-precision flags. Master weights stay fp32."""
-    if force_cpu or not cuda_ok():
-        return {"bf16": False, "fp16": False, "use_cpu": True}
+def training_precision() -> dict:
+    """SFTConfig mixed-precision flags. Master weights stay fp32. GPU only."""
+    require_cuda()
     if torch.cuda.is_bf16_supported():
         return {"bf16": True, "fp16": False, "use_cpu": False}
     return {"bf16": False, "fp16": True, "use_cpu": False}
 
 
-def inference_dtype(force_cpu: bool) -> torch.dtype:
-    if force_cpu or not cuda_ok():
-        return torch.float32
+def inference_dtype() -> torch.dtype:
+    require_cuda()
     if torch.cuda.is_bf16_supported():
         return torch.bfloat16
     return torch.float16
@@ -97,7 +113,10 @@ def load_causal_lm(model_id: str, dtype: torch.dtype, device: torch.device):
         model = AutoModelForCausalLM.from_pretrained(
             model_id, dtype=dtype, low_cpu_mem_usage=True
         )
+    if device.type != "cuda":
+        raise SystemExit(f"Refusing to load model on {device}. GPU-only.")
     model.to(device)
+    assert_on_cuda(model)
     if getattr(model.config, "pad_token_id", None) is None:
         model.config.pad_token_id = model.config.eos_token_id
     return model

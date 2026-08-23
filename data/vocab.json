@@ -41,7 +41,10 @@
     "oils",
     "fans",
     "bangles",
-    "bracelets"
+    "bracelets",
+    "pants",
+    "trousers",
+    "kurtas"
   ],
   "nouns_singular": [
     "product",
@@ -83,7 +86,10 @@
     "cream",
     "oil",
     "size",
-    "color"
+    "color",
+    "pant",
+    "trouser",
+    "kurta"
   ],
   "adjectives": [
     "new",

@@ -291,6 +291,34 @@ COMPOUND_TEMPLATES = [
     },
 ]
 
+# Number + colour adjective + noun, plus a choice question. Keep this
+# cartesian product small: colours and clothing nouns only.
+COMPOUND_ADJ_TEMPLATES = [
+    {
+        "en": "we have {num1_en} {adj1} {noun1} and {num2_en} {adj2} {noun2}, which one would you like",
+        "gu": "Amare {num1_gu} {adj1} {noun1} ane {num2_gu} {adj2} {noun2} che. Tamne kayu pasand che?",
+        "hi": "Hamare paas {num1_hi} {adj1} {noun1} aur {num2_hi} {adj2} {noun2} hain. Aapko kaunsa pasand hai?",
+    },
+    {
+        "en": "the product has {num1_en} {adj1} {noun1} and {num2_en} {adj2} {noun2} which one would you like",
+        "gu": "Aa product ma {num1_gu} {adj1} {noun1} ane {num2_gu} {adj2} {noun2} che. Tamne kayu pasand che?",
+        "hi": "Is product me {num1_hi} {adj1} {noun1} aur {num2_hi} {adj2} {noun2} hain. Aapko kaunsa pasand hai?",
+    },
+    {
+        "en": "the product have {num1_en} {adj1} {noun1} and {num2_en} {adj2} {noun2} which one would you like",
+        "gu": "Aa product ma {num1_gu} {adj1} {noun1} ane {num2_gu} {adj2} {noun2} che. Tamne kayu pasand che?",
+        "hi": "Is product me {num1_hi} {adj1} {noun1} aur {num2_hi} {adj2} {noun2} hain. Aapko kaunsa pasand hai?",
+    },
+]
+
+COMPOUND_ADJ_NOUNS = ["bracelets", "pants", "trousers", "kurtas", "shirts"]
+COMPOUND_ADJ_COLORS = ["red", "blue", "black", "white"]
+COMPOUND_ADJ_DIGIT_NUMS = [
+    {"en": "2", "gu": "2", "hi": "2"},
+    {"en": "3", "gu": "3", "hi": "3"},
+    {"en": "5", "gu": "5", "hi": "5"},
+]
+
 
 def catalog_variants(prefix: str, colors: list[str], groups: list[str], sizes: list[str]) -> str:
     lines: list[str] = []
@@ -561,6 +589,67 @@ def expand(vocab: dict) -> list[dict[str, str]]:
                                 noun2=noun2,
                             ),
                         )
+
+    # Number + colour + noun choice questions. Pair colours with noun
+    # index instead of a full adj×adj product so this stays small.
+    compound_adj_nouns = [n for n in COMPOUND_ADJ_NOUNS if n in vocab["nouns_plural"]]
+    compound_adj_num_sets = [vocab["numbers"][:4], COMPOUND_ADJ_DIGIT_NUMS]
+    for nums in compound_adj_num_sets:
+        for i, num1 in enumerate(nums):
+            for j, num2 in enumerate(nums):
+                if i == j:
+                    continue
+                for n_i, noun1 in enumerate(compound_adj_nouns):
+                    for n_j, noun2 in enumerate(compound_adj_nouns):
+                        if noun1 == noun2:
+                            continue
+                        adj1 = COMPOUND_ADJ_COLORS[n_i % len(COMPOUND_ADJ_COLORS)]
+                        adj2 = COMPOUND_ADJ_COLORS[n_j % len(COMPOUND_ADJ_COLORS)]
+                        if adj1 == adj2:
+                            adj2 = COMPOUND_ADJ_COLORS[(n_j + 1) % len(COMPOUND_ADJ_COLORS)]
+                        for tmpl in COMPOUND_ADJ_TEMPLATES:
+                            add(
+                                "gujarati",
+                                fill(
+                                    tmpl["en"],
+                                    num1_en=num1["en"],
+                                    adj1=adj1,
+                                    noun1=noun1,
+                                    num2_en=num2["en"],
+                                    adj2=adj2,
+                                    noun2=noun2,
+                                ),
+                                fill(
+                                    tmpl["gu"],
+                                    num1_gu=num1["gu"],
+                                    adj1=adj1,
+                                    noun1=noun1,
+                                    num2_gu=num2["gu"],
+                                    adj2=adj2,
+                                    noun2=noun2,
+                                ),
+                            )
+                            add(
+                                "hindi",
+                                fill(
+                                    tmpl["en"],
+                                    num1_en=num1["en"],
+                                    adj1=adj1,
+                                    noun1=noun1,
+                                    num2_en=num2["en"],
+                                    adj2=adj2,
+                                    noun2=noun2,
+                                ),
+                                fill(
+                                    tmpl["hi"],
+                                    num1_hi=num1["hi"],
+                                    adj1=adj1,
+                                    noun1=noun1,
+                                    num2_hi=num2["hi"],
+                                    adj2=adj2,
+                                    noun2=noun2,
+                                ),
+                            )
 
     return rows
 

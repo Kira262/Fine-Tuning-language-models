@@ -23,7 +23,7 @@ Full fine-tune, not LoRA:
 
 - 135M fits easily on an RTX 3050 (4GB). fp32 master weights plus AdamW still leave headroom for batch 16.
 - The task rewrites generation style; full SFT updates every layer.
-- GPU: **bf16** on Ampere (RTX 3050) when PyTorch reports it, otherwise **fp16**, with **SDPA** fused attention. CPU fallback (`--cpu`) stays fp32.
+- GPU: **bf16** on Ampere (RTX 3050) when PyTorch reports it, otherwise **fp16**, with **SDPA** fused attention. There is no CPU path.
 
 On an RTX 3050, a few thousand short sentences and 3 epochs should take **minutes**, not hours. If you OOM, drop `--batch-size` to 8.
 
@@ -94,10 +94,10 @@ What the script does:
 Defaults (override with flags):
 
 - learning rate `1e-4`, cosine schedule, 5% warmup
-- 3 epochs, batch size 16, gradient accumulation 1 (effective batch 16)
-- `max_length=512`
+- 3 epochs, batch size 4, gradient accumulation 4 (effective batch 16)
+- `max_length=1536` (catalog listings are long; 512 would truncate them)
 - `completion_only_loss=True` when your TRL version supports it, so the loss is on the assistant span, not the user prompt
-- `--cpu` forces the old fp32 CPU path
+- CUDA required; there is no `--cpu` flag
 
 Checkpoint directory: `checkpoints/smollm2-135m-romanised`.
 
@@ -113,7 +113,7 @@ python scripts/train.py \
   --save-steps 150
 ```
 
-If 512-token batches OOM on 4GB, pass `--batch-size 8 --grad-accum 2`.
+If 1536-token batches OOM on 4GB, pass `--batch-size 2` or `--batch-size 1`.
 
 Stop early if validation loss rises — 135M memorizes fast.
 

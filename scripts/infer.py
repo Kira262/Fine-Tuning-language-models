@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 
 from chat_format import MODEL_ID, to_messages  # noqa: E402
-from runtime import configure_cuda, inference_dtype, load_causal_lm  # noqa: E402
+from runtime import configure_cuda, describe_device, inference_dtype, load_causal_lm  # noqa: E402
 
 DEFAULT_CHECKPOINT = ROOT / "checkpoints" / "smollm2-135m-romanised-natural"
 
@@ -34,18 +34,17 @@ def parse_args() -> argparse.Namespace:
     )
     parser.add_argument("--language", choices=["gujarati", "hindi"], default="gujarati")
     parser.add_argument("--text", default=None, help="English sentence. Omit for interactive mode.")
-    parser.add_argument("--max-new-tokens", type=int, default=160)
+    parser.add_argument("--max-new-tokens", type=int, default=512)
     return parser.parse_args()
 
 
 def load_model(model_id: str):
-    if not torch.cuda.is_available():
-        raise SystemExit("CUDA is not available. This GPU pack requires an NVIDIA GPU.")
     configure_cuda()
+    print(f"Inference device: {describe_device()}")
     tokenizer = AutoTokenizer.from_pretrained(model_id)
     if tokenizer.pad_token is None:
         tokenizer.pad_token = tokenizer.eos_token
-    dtype = inference_dtype(force_cpu=False)
+    dtype = inference_dtype()
     model = load_causal_lm(model_id, dtype, torch.device("cuda"))
     model.eval()
     if getattr(model.config, "pad_token_id", None) is None:

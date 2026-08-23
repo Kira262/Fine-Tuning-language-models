@@ -6,17 +6,27 @@ pip install -r requirements.txt
 python -c "import torch; print(torch.cuda.is_available(), torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'no GPU')"
 
 python scripts/generate_dataset.py   # rerun after seed/natural_seed/vocab/catalog edits
-python scripts/train.py              # GPU bf16 + SDPA; minutes on RTX 3050. OOM → --batch-size 8
-# Continue from checkpoint-800 on the natural conversational mix (fresh LR; do not --resume-from-checkpoint):
+python scripts/train.py              # GPU bf16 + SDPA; SmolLM2 is GPU-only. OOM → --batch-size 2
+python scripts/infer.py --language gujarati --text "has my order shipped yet?"
+python scripts/eval.py
+# All three scripts refuse to run if CUDA is missing. Tokenizing is CPU; every forward/backward is GPU.
+
+# Continue from a finished checkpoint on new catalog data without wiping old skills.
+# Do NOT use --resume-from-checkpoint here: that keeps the old cosine LR near 0.
+
+# Continue from a finished checkpoint on new catalog data without wiping old skills.
+# Do NOT use --resume-from-checkpoint here: that keeps the old cosine LR near 0.
+cp data/splits/train.jsonl data/splits/train_catalog.jsonl
+cp data/splits/val.jsonl data/splits/val_catalog.jsonl
+python scripts/build_continue_dataset.py
 python scripts/train.py \
-  --model-id checkpoints/smollm2-135m-romanised-long/checkpoint-800 \
-  --output-dir checkpoints/smollm2-135m-romanised-natural \
+  --model-id checkpoints/smollm2-135m-romanised/checkpoint-1800 \
+  --train-file data/splits/train_continue.jsonl \
+  --val-file data/splits/val_continue.jsonl \
+  --output-dir checkpoints/smollm2-135m-romanised-continue \
   --lr 5e-5 \
-  --max-steps 900 \
-  --save-steps 150
-python scripts/infer.py --model checkpoints/smollm2-135m-romanised-natural --language gujarati --text "has my order shipped yet?"
-python scripts/eval.py --model checkpoints/smollm2-135m-romanised-natural
-# CPU fallback if needed: python scripts/train.py --cpu
+  --epochs 2
+python scripts/infer.py --model checkpoints/smollm2-135m-romanised-continue --language gujarati
 
 ## RUN the test manually
 python scripts/infer.py --model checkpoints/smollm2-135m-romanised-natural --language gujarati
